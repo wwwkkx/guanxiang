@@ -1,0 +1,16 @@
+/* Shared interaction geometry; use the active appearance palette. */
+:root[data-theme] .birth-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;margin:16px 0 12px;list-style:none; }
+:root[data-theme] .birth-steps li { display:flex;gap:7px;align-items:center;min-width:0;font-size:11px;line-height:1.5;color:var(--gx-muted); }
+:root[data-theme] .birth-steps b { display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border:1px solid var(--gx-border);border-radius:50%;color:var(--gx-accent); }
+:root[data-theme] .birth-help { margin:8px 0 15px;color:var(--gx-muted);font-size:12px;line-height:1.7; }
+:root[data-theme] .birth-optional { margin-top:16px; }
+:root[data-theme] #form-error:not([hidden]) { display:block;margin:14px 0;padding:14px 16px;border:1px solid var(--gx-accent);border-left:4px solid var(--gx-accent);border-radius:10px;background:var(--gx-surface-soft);color:var(--gx-ink);font-size:14px;line-height:1.7;outline-offset:3px; }
+:root[data-theme] #birth-form [aria-invalid="true"] { border-color:var(--gx-accent);outline:2px solid var(--gx-accent-soft); }
+:root[data-theme] .place-replacement:not([hidden]) { padding:12px;margin-top:12px;border:1px solid var(--gx-border);border-radius:10px;background:var(--gx-surface-soft); }
+:root[data-theme] .place-replacement p { margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--gx-ink); }
+:root[data-theme] .place-replacement button { margin:4px;padding:9px 11px;background:var(--gx-surface);color:var(--gx-ink);border:1px solid var(--gx-border);border-radius:7px;font:inherit;font-size:12px;cursor:pointer; }
+@media(max-width:400px){:root[data-theme] #birth-form .two{grid-template-columns:minmax(0,1fr);gap:0}}
+:root[data-theme] .place-field .place-search { grid-template-columns:minmax(0,1fr) 58px; }
+:root[data-theme] .calendar-reading-link button { margin-top:8px;padding:10px 16px;border:1px solid var(--gx-border);border-radius:10px;background:var(--gx-accent);color:#132033;font:inherit;font-size:14px;cursor:pointer; }
+:root[data-theme="light"] .calendar-reading-link button { color:#fff; }
+@media(max-width:380px) { :root[data-theme] .birth-steps { gap:5px; } :root[data-theme] .birth-steps li { flex-direction:column;align-items:flex-start;gap:4px;font-size:10px; } }

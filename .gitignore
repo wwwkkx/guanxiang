@@ -1,0 +1,30 @@
+# secrets & local config
+.env
+*.env
+!*.env.example
+!deploy/production.env.template
+观象配置.txt
+
+# runtime data
+server/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pid
+
+# private editorial sources (not part of the open-source release)
+copy-source/
+web/dist/editorial-copy.js
+
+# local artefacts
+node_modules/
+logs/
+outputs/
+media/
+qa/
+.qa/
+*.log
+*.tar
+__pycache__/
+.DS_Store
+Thumbs.db

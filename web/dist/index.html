@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <script src="theme.js?v=20261016-ui-1"></script>
+  <link rel="stylesheet" href="theme.css?v=20260930-1">
+  <link rel="stylesheet" href="theme-panels.css?v=20260930-1">
+  <link rel="stylesheet" href="theme-control.css?v=20261014-hig-1">
+  <link rel="stylesheet" href="place-search.css?v=20260930-3">
+  <link rel="stylesheet" href="onboarding.css?v=20260930-4">
+  <link rel="stylesheet" href="account-surfaces.css?v=20260930-4">
+  <link rel="stylesheet" href="date-gender-input.css?v=20261008-1">
+  <link rel="stylesheet" href="pattern-decision.css?v=20261008-1">
+  <link rel="stylesheet" href="hig-experience.css?v=20261014-hig-1">
+  <link rel="stylesheet" href="rectification.css?v=20261015-rectify-1">
+  <title>观象 · 时空命理研判</title>
+  <meta name="description" content="结合真太阳时、出生地气候、四柱十神与格局关系的多层命理研判。">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="观象"><meta property="og:title" content="观象 · 时空命理研判"><meta property="og:description" content="先校正出生时空，再看五行如何真正发生关系。白话速览与专业解读一键切换。"><meta property="og:url" content="https://lookelephant.site/">
+  <link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181614'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23eee4cc'/%3E%3Cpath d='M32 11a10.5 10.5 0 0 1 0 21 10.5 10.5 0 0 0 0 21 21 21 0 0 0 0-42z' fill='%23a6322b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fix.css">
+  <link rel="stylesheet" href="reading.css?v=5">
+  <link rel="stylesheet" href="celestial.css?v=20261014-share-2">
+  <link rel="stylesheet" href="narrative.css?v=8">
+  <link rel="stylesheet" href="ai-client.css?v=1">
+  <link rel="stylesheet" href="legal-consent.css?v=1">
+  <link rel="stylesheet" href="editorial-copy.css?v=7">
+  <link rel="stylesheet" href="editorial-extensions.css?v=3">
+<link rel="stylesheet" href="guide.css"><style>.specific-host{margin:22px 0}.specific-host [aria-pressed=true]{background:#d7b87733;outline:2px solid #c79942}.specific-bars{display:grid;grid-template-columns:1fr 1fr;gap:12px}.specific-bars button{display:flex;align-items:center;gap:12px;background:transparent;color:inherit;border:1px solid #bd9b6540;border-radius:8px;padding:12px;cursor:pointer;font:inherit}.specific-bars meter{flex:1;min-width:30px}.specific-bars button:disabled{opacity:.5;cursor:default}#specific-article{max-width:850px;margin:28px auto}#specific-article p{font-size:1rem;line-height:2}@media(max-width:650px){.specific-bars{grid-template-columns:1fr}}</style></head>
+<body><div class="grain"></div><div class="orb a"></div><div class="orb b"></div>
+<a class="gx-skip" href="#main">跳到主要内容</a>
+<header class="gx-site-header"><a class="brand" href="/" aria-label="观象首页"><span class="seal">象</span><span><b>观象</b><small>时空命理研判</small></span></a><nav class="gx-site-nav" aria-label="站点导航"><a href="/" aria-current="page">排盘</a><a href="/learn.html">小课堂</a></nav><div class="method"><i></i>多模型 · 可溯源 · 不定论</div></header>
+<main id="main" tabindex="-1">
+  <section class="workspace">
+    <div class="hero"><p class="kicker">天地有节 · 人生有变</p><h1>不是缺什么，<br><em>就补什么。</em></h1><p>同一命盘落在不同经纬、气候与节令里，寒暖燥湿的轻重并不相同。先校正出生时空，再看五行如何真正发生关系。</p><div class="chips"><span>真太阳时</span><span>节气月令</span><span>历史气候</span><span>十神格局</span></div></div>
+    <form id="birth-form" class="paper" novalidate>
+      <div class="paper-head"><div><small>壹 · 定时空</small><h2>出生信息</h2></div></div>
+      <ol class="birth-steps" aria-label="首次排盘步骤"><li><b>壹</b><span>填写出生时间</span></li><li><b>贰</b><span>确认地点与同意</span></li><li><b>叁</b><span>展开命象</span></li></ol>
+      <p class="birth-help">无需注册即可排盘。填写出生时刻与城市，先看时空校正，再逐步探索命盘。</p>
+      <label for="birth-name">称谓 <small>选填</small></label><input id="birth-name" name="name" maxlength="12" placeholder="如何称呼你">
+      <div class="two birth-date-time"><div><label for="date">公历日期</label><input id="date" name="date" type="text" inputmode="text" placeholder="YYYY-MM-DD" autocomplete="bday" spellcheck="false" maxlength="24" aria-describedby="date-help date-error" required><p id="date-help" class="birth-input-help">年-月-日 · 可直接输入或粘贴</p><p id="date-error" class="birth-input-error" aria-live="polite" hidden></p></div><div><label for="time">钟表时间</label><input id="time" name="time" type="text" inputmode="text" placeholder="HH:mm" autocomplete="off" spellcheck="false" maxlength="16" aria-describedby="time-help time-error" required><p id="time-help" class="birth-input-help">24 小时制 · 时:分</p><p id="time-error" class="birth-input-error" aria-live="polite" hidden></p></div></div>
+      <div class="gx-place-heading"><label id="place-label" for="place">出生地 <small>搜索城市，选择出生地</small></label><details class="gx-location-info" id="gx-location-info"><summary aria-label="了解出生地搜索的数据使用">ⓘ</summary><div role="note"><p>点击搜索时，城市名或地点编号会发送至 Open-Meteo，不含生日。历史气候查询另按下方排盘同意处理。</p><a href="/privacy#location-data" target="_blank" rel="noopener">了解数据使用</a></div></details></div>
+      <div class="place-field"><div class="place-search"><input id="place" placeholder="例如：哈尔滨、广州、成都" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="place-options" aria-expanded="false"><button type="button" id="place-btn" aria-label="搜索出生地" aria-controls="place-results">搜索</button></div>
+      <div id="place-results" class="place-results" aria-busy="false" hidden></div></div><div id="geo-chip" class="geo-chip" hidden></div>
+      <details id="manual-location"><summary>手动填写经纬度与时区</summary><p id="manual-location-help" class="birth-help">手动输入会保留。主动选择新的城市可更新坐标，并支持撤销。纬度 −90～90，经度 −180～180；必须同时填写时区，例如 Asia/Shanghai。只输入经纬度无法确定历史钟表时间。</p><div class="three"><div><label for="lat">纬度</label><input id="lat" name="lat" aria-describedby="manual-location-help" min="-90" max="90" type="number" step="any"></div><div><label for="lon">经度</label><input id="lon" name="lon" aria-describedby="manual-location-help" min="-180" max="180" type="number" step="any"></div><div><label for="tz">时区 · 可搜索城市</label><input id="tz" name="timezone" aria-describedby="manual-location-help" placeholder="Asia/Shanghai"></div></div><div id="place-replacement" class="place-replacement" role="status" hidden><p>手动坐标已保留。是否改用搜索结果？</p><button id="place-replace-accept" type="button">使用搜索结果</button><button id="place-replace-cancel" type="button">保留手动坐标</button></div></details>
+      <details class="birth-optional"><summary>补充寒暖记忆 · 选填</summary><label for="climate">你对出生时当地寒暖的记忆 <small>可修正气象模型</small></label>
+      <select id="climate" name="climate"><option value="auto">由历史气象资料判断</option><option value="cold">当时已经明显寒冷</option><option value="cool">当时偏凉</option><option value="mild">当时仍较温和</option><option value="hot">当时炎热</option></select></details>
+      <fieldset class="birth-gender" aria-describedby="gender-help gender-error"><legend>性别 <small id="gender-help">用于传统大运顺逆计算</small></legend><div class="birth-gender-options"><label class="birth-gender-choice" for="gender-male"><input id="gender-male" type="radio" name="gender-choice" value="1" required><span>男</span></label><label class="birth-gender-choice" for="gender-female"><input id="gender-female" type="radio" name="gender-choice" value="0" required><span>女</span></label></div><p id="gender-error" class="birth-input-error" aria-live="polite" hidden></p><select id="gender" name="gender" tabindex="-1" aria-hidden="true" hidden><option value="">请选择性别</option><option value="1">男</option><option value="0">女</option></select></fieldset>
+      <label class="consent-line"><input id="guest-consent" type="checkbox" required><span>我已阅读并同意<a href="/terms" target="_blank" rel="noopener">《用户服务协议》</a>与<a href="/privacy" target="_blank" rel="noopener">《隐私政策》</a>，同意本次排盘与历史气候查询。</span></label>
+      <button id="calculate-btn" class="primary" type="submit">展开命象　→</button>
+      <div id="form-error" class="form-error" role="alert" aria-live="assertive" tabindex="-1" hidden></div>
+      <p class="privacy">生辰在本机计算，不自动保存到本站。历史气候查询会向 Open-Meteo 发送对应日期与坐标；主动保存档案时另行确认。</p>
+    </form>
+  </section>
+  <section id="loading" class="loading" hidden><div><span>木</span><span>火</span><span>土</span><span>金</span><span>水</span></div><p>正在校正经纬、节令与历史气候…</p></section>
+  <section id="result" class="result" hidden>
+    <div class="result-title"><div><p class="kicker">命盘研判 · <span id="confidence"></span></p><h2 id="result-name"></h2></div><div class="solar"><b id="solar-time"></b><small>真太阳时</small></div></div>
+    <div id="context" class="context"></div><div id="pillars" class="pillars"></div>
+    <nav class="tabs"><button class="tab" data-tab="calendar">生辰历 · 干支详解</button><button class="tab" data-tab="fortune">大运流年</button><button class="tab active" data-tab="overview">总览</button><button class="tab" data-tab="structure">十神格局</button><button class="tab" data-tab="spacetime">时空校正</button><button class="tab" data-tab="evidence">推演依据</button></nav>
+    <div id="overview" class="tab-panel active"><div class="dashboard"><article class="panel"><div class="panel-head"><h3>五行不是计数题</h3><span id="strength"></span></div><div class="wheel"><div id="wheel-core"><b id="day-master"></b><small>日主</small></div><div id="element-dots"></div></div><div id="bars" class="bars"></div></article><article id="reading" class="panel reading"></article></div><div id="climate-contrast" class="contrast"></div></div>
+    <div id="calendar" class="tab-panel"><div id="birth-calendar"></div><div id="pillar-details" class="pattern-grid"></div></div>
+    <div id="fortune" class="tab-panel"><div id="fortune-content"></div></div>
+    <div id="structure" class="tab-panel"><div id="ten-gods" class="god-grid"></div><div id="patterns" class="pattern-grid"></div></div>
+    <div id="spacetime" class="tab-panel"><div id="time-correction" class="timeline"></div><div id="weather" class="weather"></div></div>
+    <div id="evidence" class="tab-panel"><div id="evidence-list"></div><div class="boundary"><b>阅读边界</b><p>不同流派对旺衰、格局和用神的权重并不一致。本页展示规则如何得出结论，而不是把推断伪装成事实。仅供传统文化研究与娱乐参考。</p></div></div>
+  </section>
+</main>
+<footer><span>观象 · 传统文化数字体验</span><span>天文校正参考 NOAA · 地点与气候数据 Open‑Meteo</span><span><a href="/learn.html">概念小课堂</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">用户服务协议</a> · <a href="/account.html">账号中心</a></span><details id="gx-technical-notes" class="gx-technical-notes"><summary>技术说明与开源致谢</summary><p>农历、节气与宫位算法使用 <a href="https://github.com/6tail/lunar-javascript" target="_blank" rel="noreferrer">lunar-javascript（MIT）</a>；真太阳时含均时差近似计算。气象采用 Open-Meteo 历史再分析网格资料，不是出生现场实测。依赖许可随源文件保留。</p></details></footer>
+<link rel="stylesheet" href="calendar-complete.css?v=1">
+<link rel="stylesheet" href="motion-refinement.css?v=1">
+<script src="place-geocoding.js?v=20260930-3"></script>
+<script src="lunar.js"></script><script src="app.js?v=20261015-plain-1"></script><script src="calendar.js?v=20261015-rectify-1"></script><script src="weather-sampling.js?v=20261015-rectify-1"></script><script src="reading.js?v=20261008-1"></script><script src="fate.js?v=20261008-1"></script><script src="celestial.js?v=20261014-share-2"></script><script src="narrative.js?v=8"></script><script src="guide.js"></script><script src="editorial-policy.js?v=20261014-1"></script><script src="editorial-loader.js?v=20261015-rectify-1"></script><script src="specific-reading.js?v=2"></script><script src="pattern-rules.js?v=20261015-rectify-1"></script><script src="pattern-engine.js?v=20261008-1"></script><script src="calendar-complete.js?v=20261014-hig-1"></script><script src="config.js"></script><script src="ai-client.js?v=20260930-4"></script><script src="theory-evidence.js?v=20260930-4"></script><script src="account-bridge.js?v=20261015-rectify-1"></script><link rel="stylesheet" href="birth-workbench.css"><script src="birth-workbench-core.js?v=2"></script><script src="birth-workbench.js?v=20261015-settings-1"></script><script src="share-artwork.js?v=20261014-share-2"></script><script src="birth-workbench-export.js?v=20261014-share-2"></script><script src="birth-workbench-summary.js?v=20261014-1"></script><link rel="stylesheet" href="life-space.css"><link rel="stylesheet" href="element-map.css?v=2"><link rel="stylesheet" href="experience-refinement.css"><link rel="stylesheet" href="ui-refinement.css?v=2"><link rel="stylesheet" href="mobile-polish.css?v=1"><script src="element-space.js?v=20261014-hig-1"></script><script src="journal-stats.js"></script><script src="life-journal.js?v=20261014-hig-1"></script><script src="direct-reading.js"></script><script src="editorial-runtime.js?v=20261015-rectify-1"></script><script src="editorial-extensions.js?v=20261015-rectify-1"></script><script src="editorial-evidence.js?v=20261015-rectify-1"></script><script src="editorial-language.js?v=20261015-rectify-1"></script>
+<link rel="stylesheet" href="optimization-dashboard.css?v=20261014-1"><link rel="stylesheet" href="share-card.css?v=20261014-share-2"><link rel="stylesheet" href="product-polish.css?v=20261014-1">
+<script src="optimization-dashboard.js?v=20261015-plain-1"></script><script src="qr-code.js?v=20261014-1"></script><script src="share-card.js?v=20261016-copy-1"></script><script src="product-polish.js?v=20261015-rectify-1"></script>
+<link rel="stylesheet" href="settings-panel.css?v=20261015-settings-1">
+<script src="hig-experience.js?v=20261015-plain-1"></script>
+<script src="site-chrome.js?v=20261016-ui-1"></script>
+<link rel="stylesheet" href="plain-reading.css?v=20261016-elements-1">
+<script src="plain-element-art.js?v=20261016-elements-1"></script>
+<script src="plain-reading-copy.js?v=20261016-copy-1"></script>
+<script src="plain-reading-model.js?v=20261016-copy-1"></script>
+<script src="plain-reading.js?v=20261016-elements-1"></script>
+<link rel="stylesheet" href="gx-design.css?v=20261016-ui-1">
+<script src="gx-experience.js?v=20261016-ui-1"></script>
+</body></html>

@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),lib=require('../web/dist/lunar.js'),ctx=vm.createContext({...lib,console,Date,Intl,localStorage:{getItem:()=>null}}),read=n=>readFileSync('../web/dist/'+n,'utf8');
+vm.runInContext(read('app.js').split("$('#place-btn').onclick")[0],ctx);
+vm.runInContext(read('calendar.js').split('const originalRender')[0],ctx);
+vm.runInContext(read('calendar-complete.js').split('function completeCalendar')[0],ctx);
+vm.runInContext('function periodReading(){return ""}',ctx);vm.runInContext(read('birth-workbench-core.js'),ctx);
+const run=s=>vm.runInContext(s,ctx);
+run("var d={date:'2000-11-16',time:'04:30',lat:39.9,lon:116.4,timezone:'Asia/Shanghai',gender:'1'}; var ch=chart(d)");
+assert.deepEqual(Array.from(run('ch.p.map(([g,z])=>G[g]+Z[z])')),['庚辰','丁亥','戊寅','甲寅']);
+assert.equal(run('birthParameters(ch).胎元'),'戊寅');assert.equal(run('birthParameters(ch).命宫'),'庚辰');assert.equal(run('birthParameters(ch).身宫'),'戊寅');assert.equal(run('birthParameters(ch).胎息'),'癸亥');
+for(const year of [1901,2000,2026,2099]){ctx.testYear=year;const terms=run('birthTerms(testYear)');assert.equal(terms.length,12);assert.ok(terms.every(t=>Number.isFinite(t.instant)));assert.ok(terms.every((t,i)=>!i||t.instant>terms[i-1].instant));}
+run("birthSettings.solar=false;birthSettings.lateZi=true;var late=chart({...d,time:'23:30'})");const before=run('late.localEc.getDay()');run("birthSettings.lateZi=false;var next=chart({...d,time:'23:30'})");assert.notEqual(before,run('next.localEc.getDay()'));assert.equal(run('next.s.corr'),0);
+run('birthSettings=cleanBirthSettings()');const n=run('chartStars(d,ch).flat().length');run("birthSettings.disabledStars=['太极贵人']");assert.ok(run('chartStars(d,ch).flat().length')<n);assert.equal(run("chartStars(d,ch).flat().some(s=>s.name==='太极贵人')"),false);
+console.log('PASS: reference four pillars/parameters, solar toggle, late-Zi boundary, chronological terms 1901–2099, star filtering');
+assert.throws(()=>run("civilInstant({date:'2024-03-10',time:'02:30',timezone:'America/New_York'})"),/不存在/);
+assert.throws(()=>run("civilInstant({date:'2024-10-06',time:'02:15',timezone:'Australia/Lord_Howe'})"),/不存在/);
+assert.throws(()=>run("civilInstant({date:'2011-12-30',time:'12:00',timezone:'Pacific/Apia'})"),/不存在/);
+assert.throws(()=>run("civilInstant({date:'2026-02-31',time:'12:00',timezone:'Asia/Shanghai'})"),/日期无效/);
+assert.equal(run("new Date(civilInstant({date:'2024-11-03',time:'01:30',timezone:'America/New_York'})).toISOString()"),'2024-11-03T05:30:00.000Z');
+assert.equal(run("civilResolution({date:'2024-11-03',time:'01:30',timezone:'America/New_York'}).ambiguous"),true);
+console.log('PASS: DST missing/repeated hours, half-hour transitions, skipped date, invalid calendar date');

@@ -1,0 +1,50 @@
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const context=vm.createContext({});
+const app=readFileSync('../web/dist/app.js','utf8');
+vm.runInContext(app.slice(0,app.indexOf('async function findPlace')),context);
+// Classification now reports capacity alongside the structural type. Load the
+// actual production pure functions, which live below the location UI handler.
+vm.runInContext(app.split(/\r?\n/).filter(line=>/^function (relations|analyze)\(/.test(line)).join('\n'),context);
+vm.runInContext('var render=()=>{};var patternAssessment,patternMarkup;function godLocations(ch){const out={};ch.p.forEach(([g,z],i)=>{if(i!==2)(out[god(ch.p[2][0],g)]??=[]).push("干");H[z].forEach(h=>(out[god(ch.p[2][0],GI[h])]??=[]).push("藏"))});return out;}',context);
+vm.runInContext(readFileSync('../web/dist/pattern-rules.js','utf8'),context);
+vm.runInContext(readFileSync('../web/dist/pattern-engine.js','utf8'),context);
+const classify=(p)=>context.classifyPattern({p});
+assert.equal(classify([[8,11],[1,3],[0,7],[1,3]]).primary,'曲直格');
+assert.notEqual(classify([[6,11],[1,3],[0,7],[1,3]]).primary,'曲直格');
+assert.equal(classify([[8,8],[8,0],[8,4],[6,0]]).primary,'润下格');
+assert.equal(classify([[0,2],[2,6],[2,10],[2,6]]).primary,'炎上格');
+assert.equal(classify([[4,5],[6,9],[6,1],[6,9]]).primary,'从革格');
+assert.equal(classify([[4,4],[4,10],[4,1],[2,7]]).primary,'稼穑格');
+assert.notEqual(classify([[8,8],[8,0],[8,4],[6,6]]).primary,'润下格');
+assert.equal(classify([[0,0],[2,2],[0,4],[4,6]]).base,'建禄格');
+assert.equal(classify([[0,0],[2,3],[0,4],[4,6]]).base,'阳刃格');
+const example=classify([[6,4],[3,11],[4,2],[0,2]]);
+assert.equal(example.base,'偏财格');
+assert.equal(example.primary,'七杀格');
+assert.equal(example.chosen.god,'七杀');
+assert.equal(example.transformed.god,'七杀');
+assert.equal(example.wealthFeedsKill,true);
+assert.equal(example.wealthKill.status,'财滋杀，财格受损');
+assert.equal(example.wealthKill.killRoots.length,3);
+assert.equal(example.wealthKill.food.length,1);
+assert.equal(example.wealthKill.food[0].roots.length,0);
+assert.equal(example.wealthKill.food[0].distance,3);
+assert.equal(example.wealthKill.food[0].suppressed,false,'an unrooted print is not an effective blocker');
+assert.equal(example.wealthKill.foodRescue,false);
+assert.equal(example.wealthKill.killCombination.length,0);
+const foodRescueExample=classify([[0,4],[6,11],[4,4],[2,8]]);
+assert.equal(foodRescueExample.wealthKill.foodRescue,true);
+assert.equal(foodRescueExample.wealthKill.status,'财格带杀，食神制杀有接应');
+const killCombinationExample=classify([[0,2],[5,11],[4,4],[2,8]]);
+assert.equal(killCombinationExample.wealthKill.killCombination.length,1);
+assert.equal(killCombinationExample.wealthKill.status,'财格带杀，天干合杀有牵制');
+assert.equal(classify([[6,4],[3,11],[4,2],[2,2]]).transformed,null);
+let count=0;
+for(let dm=0;dm<10;dm++)for(let month=0;month<12;month++){
+ const result=classify([[0,0],[2,month],[dm,4],[4,6]]);
+ assert.ok(result.primary&&!/候选|待定/.test(result.primary));
+ assert.equal(result.audits.length,5);count++;
+}
+console.log('PASS: 120 day-stem/month classifications; special-pattern hits, blocking stems, branch clash, Jianlu and Yangren');

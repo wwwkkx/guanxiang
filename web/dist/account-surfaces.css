@@ -1,0 +1,26 @@
+/* Login guidance lives inside private features, never as an extra account bar. */
+.account-gate {
+  padding: 16px 18px;
+  margin: 12px 0;
+  border: 1px solid var(--gx-border, #6d829d66);
+  border-radius: 12px;
+  background: var(--gx-surface-soft, #dcb5770c);
+}
+.account-gate p {
+  margin: 0 0 12px;
+  color: var(--gx-secondary, #b6c5d2);
+  line-height: 1.75;
+}
+.account-gate .account-entry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  max-width: 100%;
+  padding: 9px 15px;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.5;
+}
+.account-gate[hidden], #bw-profile-controls[hidden], #journal-private[hidden],
+#journal-refresh[hidden] { display: none !important; }

@@ -1,0 +1,14 @@
+{
+  "name": "guanxiang-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node audit-check.mjs",
+    "audit:preview": "node audit-preview.mjs",
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/db.mjs && node --check src/auth.mjs && node --check src/openai.mjs && node --check src/secrets.mjs"
+  },
+  "engines": { "node": ">=22.5" }
+}

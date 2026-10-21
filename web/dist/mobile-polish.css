@@ -1,0 +1,70 @@
+/* Keep interpretive cards readable inside narrow result columns. */
+.result .editorial-pair {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(18px, 4vw, 30px);
+  overflow-wrap: anywhere;
+}
+
+.result .editorial-pair h4,
+.result .editorial-pair p {
+  max-width: 100%;
+}
+
+.guide-topics button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.specific-bars button {
+  min-width: 0;
+}
+
+.specific-bars button > span:first-child {
+  flex: none;
+}
+
+.specific-bars button > span:last-child {
+  flex: none;
+  min-width: 3ch;
+  text-align: right;
+}
+
+.specific-meter {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #a69b8829;
+}
+
+.specific-meter-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--specific-fill, #78b8ac);
+}
+
+/* Related yin/yang ten-god pairs share a hue family, but remain distinguishable. */
+.specific-bars button[data-specific-god="比肩"] { --specific-fill: #46b6a6; }
+.specific-bars button[data-specific-god="劫财"] { --specific-fill: #258f9d; }
+.specific-bars button[data-specific-god="食神"] { --specific-fill: #d6a75a; }
+.specific-bars button[data-specific-god="伤官"] { --specific-fill: #d88364; }
+.specific-bars button[data-specific-god="正财"] { --specific-fill: #c1af6a; }
+.specific-bars button[data-specific-god="偏财"] { --specific-fill: #dc924d; }
+.specific-bars button[data-specific-god="正官"] { --specific-fill: #719dce; }
+.specific-bars button[data-specific-god="七杀"] { --specific-fill: #8a84cd; }
+.specific-bars button[data-specific-god="正印"] { --specific-fill: #ad86bd; }
+.specific-bars button[data-specific-god="偏印"] { --specific-fill: #ba7caa; }
+
+@media (max-width: 760px) {
+  .result .editorial-pair { padding: 18px 20px; }
+  .result .editorial-pair h4 { line-height: 1.5; }
+  .specific-bars button { gap: 10px; }
+}

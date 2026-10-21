@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily Guanxiang production database backup
+
+[Timer]
+OnCalendar=*-*-* 03:15:00 Asia/Shanghai
+Persistent=true
+RandomizedDelaySec=15m
+Unit=guanxiang-backup.service
+
+[Install]
+WantedBy=timers.target

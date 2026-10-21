@@ -1,0 +1,15 @@
+Guanxiang (观象)
+Copyright 2026 AresW
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles third-party software:
+
+- lunar-javascript (web/dist/lunar.js)
+  Copyright (c) 2018 6tail
+  Licensed under the MIT License; see web/dist/lunar-LICENSE.txt
+  https://github.com/6tail/lunar-javascript
+
+The original editorial copy (interpretation texts) used on lookelephant.site is
+NOT included. server/content/editorial-copy.json in this repository is a
+structural placeholder and contains no original interpretation text.

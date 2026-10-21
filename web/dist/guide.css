@@ -1,0 +1,29 @@
+.guide-start h3,.guide-article h3{font-size:1.7rem;line-height:1.45}
+.guide-meta{font-size:.85rem;opacity:.72;line-height:1.7}
+.guide-start p,.guide-article p{font-size:1rem;line-height:1.95}
+.guide-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;margin-top:22px}
+.guide-topics{display:flex;flex-direction:column;gap:10px;align-self:start;position:sticky;top:18px}
+.guide-topics button,.guide-shortcuts button{font:inherit;cursor:pointer;text-align:left;padding:16px;background:transparent;color:inherit;border:1px solid currentColor;border-radius:10px}
+.guide-topics button[aria-pressed=true]{background:#d7b87722;border-color:#c79942;box-shadow:inset 3px 0 #c79942}
+.guide-topics strong,.guide-topics span{display:block}
+.guide-topics span{font-size:.88rem;opacity:.8;margin-top:6px;line-height:1.6}
+.guide-shortcuts{display:flex;flex-wrap:wrap;gap:10px}
+.guide-shortcuts button{padding:10px 14px;font-size:.9rem}
+.specific-host .guide-shortcuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));grid-auto-rows:68px;gap:12px}
+.specific-host .guide-shortcuts button{width:100%;height:100%;min-width:0;display:grid;place-items:center;padding:10px 12px;text-align:center;line-height:1.35;white-space:normal}
+.guide-article{min-width:0}
+.guide-paragraph{margin:26px 0}
+.guide-paragraph h4{font-size:1.1rem;line-height:1.5}
+.guide-proof{padding:16px;border:1px solid #bd9b6540;border-radius:10px;margin:18px 0}
+.guide-proof summary{cursor:pointer;font-size:.95rem;line-height:1.6}
+.guide-deck{opacity:.85}
+.guide-topics button:focus-visible,.guide-shortcuts button:focus-visible{outline:3px solid #c79942;outline-offset:3px}
+@media(max-width:760px){
+ .guide-layout{grid-template-columns:1fr}
+ .guide-topics{position:static;display:grid;grid-template-columns:1fr 1fr}
+ .guide-topics button{padding:12px}
+ .guide-topics span{font-size:.85rem}
+ .guide-article{padding:20px}
+ .specific-host .guide-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:64px;gap:9px}
+ .specific-host .guide-shortcuts button{padding:8px;font-size:.84rem}
+}

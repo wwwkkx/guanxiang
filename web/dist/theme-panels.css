@@ -1,0 +1,651 @@
+/* Daylight palette for generated readings, calendars, and personal workspaces.
+   Layout and animation remain shared with the original night interface. */
+:root[data-theme="light"] .long-reading h4,
+:root[data-theme="light"] .long-reading h5,
+:root[data-theme="light"] .reading-section h4,
+:root[data-theme="light"] .result .panel h4,
+:root[data-theme="light"] .result .panel h5 {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .long-reading p,
+:root[data-theme="light"] .result .panel p,
+:root[data-theme="light"] .result .panel li,
+:root[data-theme="light"] .result .guide-article p,
+:root[data-theme="light"] .result details {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .result .panel small,
+:root[data-theme="light"] .result .guide-meta,
+:root[data-theme="light"] .result .table-guide,
+:root[data-theme="light"] .plain-reading > p,
+:root[data-theme="light"] .birth-table tbody th {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .birth-table thead {
+  background: var(--gx-surface-soft);
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .birth-table th,
+:root[data-theme="light"] .birth-table td,
+:root[data-theme="light"] .reading-section,
+:root[data-theme="light"] .calendar-links,
+:root[data-theme="light"] .calendar-explain > article {
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .birth-table .day-column {
+  background: var(--gx-accent-soft);
+}
+
+:root[data-theme="light"] .birth-table tbody tr:hover td {
+  background: #e8edf1;
+}
+
+:root[data-theme="light"] .birth-table tbody tr:first-child td,
+:root[data-theme="light"] .birth-table tbody tr:nth-child(3) td {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .complete-table tbody td,
+:root[data-theme="light"] .complete-table tbody th,
+:root[data-theme="light"] .complete-table tbody tr:first-child td,
+:root[data-theme="light"] .complete-table tbody tr:nth-child(3) td {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .complete-table tbody tr:nth-child(2n),
+:root[data-theme="light"] .table-guide,
+:root[data-theme="light"] .calendar-explain details,
+:root[data-theme="light"] .result .guide-proof,
+:root[data-theme="light"] .result .guide-proof[open] {
+  background: var(--gx-surface-soft);
+}
+
+/* Time dial and seasonal preview retain their element-coded visual language. */
+:root[data-theme="light"] .star-field i {
+  background: #bdad8a;
+  box-shadow: 0 0 8px #cbb99355;
+}
+
+:root[data-theme="light"] .motion-toggle {
+  color: var(--gx-accent);
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .motion-toggle:hover {
+  background: var(--gx-accent-soft);
+}
+
+:root[data-theme="light"] .orbit-edge {
+  stroke: #a8824455;
+}
+
+:root[data-theme="light"] .orbit-ticks {
+  stroke: #9b783e;
+}
+
+:root[data-theme="light"] .orbit-inner {
+  stroke: #567d9a55;
+}
+
+:root[data-theme="light"] .time-orbit text {
+  fill: var(--gx-muted);
+}
+
+:root[data-theme="light"] .time-orbit text.current {
+  fill: var(--gx-accent);
+  filter: drop-shadow(0 0 5px #d2ad5f33);
+}
+
+:root[data-theme="light"] #hour-pointer line {
+  stroke: var(--gx-accent);
+}
+
+:root[data-theme="light"] #hour-pointer circle {
+  fill: var(--gx-accent);
+  filter: drop-shadow(0 0 5px #c09b5355);
+}
+
+:root[data-theme="light"] .time-orbit .minute-tick {
+  stroke: #9ba9b1;
+}
+
+:root[data-theme="light"] .time-orbit .minute-tick.current,
+:root[data-theme="light"] #minute-pointer line {
+  stroke: var(--gx-element-water);
+  filter: none;
+}
+
+:root[data-theme="light"] .time-orbit .minute-number {
+  fill: #577b93;
+}
+
+:root[data-theme="light"] #minute-pointer circle {
+  fill: var(--gx-element-water);
+  stroke: #f4f8fc;
+  filter: drop-shadow(0 0 4px #608eb444);
+}
+
+:root[data-theme="light"] .dial-readout b {
+  color: var(--gx-accent);
+  text-shadow: 0 0 24px #c09b5320;
+}
+
+:root[data-theme="light"] .dial-readout span,
+:root[data-theme="light"] #dial-minute {
+  color: var(--gx-element-water);
+}
+
+:root[data-theme="light"] .dial-readout small,
+:root[data-theme="light"] .dial-caption,
+:root[data-theme="light"] .mini-sky small,
+:root[data-theme="light"] #flow-description {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .dial-aura {
+  background: conic-gradient(from 0deg, #477b821c, transparent, #bf954a1e, transparent, #477b821c);
+}
+
+:root[data-theme="light"] .paper-head .dial {
+  border-color: var(--gx-accent);
+  box-shadow: 0 0 20px #b4894520;
+}
+
+:root[data-theme="light"] .paper-head .dial::before,
+:root[data-theme="light"] .paper-head .dial::after {
+  background: #547e9a88;
+}
+
+:root[data-theme="light"] .paper-head .dial i {
+  background: var(--gx-accent);
+  box-shadow: 0 0 10px #c59b4b55;
+}
+
+:root[data-theme="light"] .mini-sky > div {
+  border-color: var(--gx-border);
+  background: var(--gx-surface-raised);
+}
+
+:root[data-theme="light"] .mini-sky b {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .mini-sky .season-preview {
+  background: radial-gradient(ellipse at 0% 50%, color-mix(in srgb, var(--season-color) 12%, transparent), transparent 75%), var(--gx-surface-raised);
+}
+
+:root[data-theme="light"] .season-preview b,
+:root[data-theme="light"] .season-preview svg {
+  color: var(--season-color);
+}
+
+:root[data-theme="light"] .season-preview svg {
+  filter: drop-shadow(0 0 9px color-mix(in srgb, var(--season-color) 20%, transparent));
+}
+
+:root[data-theme="light"] .season-key span:nth-child(1) { color: var(--gx-element-wood); }
+:root[data-theme="light"] .season-key span:nth-child(2) { color: var(--gx-element-metal); }
+:root[data-theme="light"] .season-key span:nth-child(3) { color: #a65d36; }
+:root[data-theme="light"] .season-key span:nth-child(4) { color: var(--gx-element-water); }
+
+:root[data-theme="light"] .flow-switch button {
+  color: var(--gx-muted);
+  background: var(--gx-surface-soft);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .flow-switch button[aria-pressed="true"] {
+  background: #e6f1e9;
+  border-color: #669984;
+  color: #24674c;
+}
+
+:root[data-theme="light"] .flow-switch button[data-flow="克"][aria-pressed="true"] {
+  background: #f7eae8;
+  border-color: #b77973;
+  color: #9d4945;
+}
+
+:root[data-theme="light"] .flow-arrow { stroke: var(--gx-element-wood); }
+:root[data-theme="light"] #flow-diagram[data-mode="克"] .flow-arrow { stroke: var(--gx-element-fire); }
+:root[data-theme="light"] .flow-edge-label {
+  fill: var(--gx-ink);
+  stroke: var(--gx-surface-raised);
+}
+
+/* Rule-based reading and editorial modules. */
+:root[data-theme="light"] .guide-topics button,
+:root[data-theme="light"] .guide-shortcuts button {
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .guide-topics button[aria-pressed="true"],
+:root[data-theme="light"] .guide-shortcuts button[aria-pressed="true"] {
+  background: var(--gx-accent-soft);
+  border-color: var(--gx-accent);
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .guide-topics span,
+:root[data-theme="light"] .guide-meta,
+:root[data-theme="light"] .editorial-pair-kicker,
+:root[data-theme="light"] .editorial-foundation-compact span,
+:root[data-theme="light"] .editorial-module-card > summary span,
+:root[data-theme="light"] .editorial-hidden-grid summary span {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .result details > summary,
+:root[data-theme="light"] .editorial-domains summary,
+:root[data-theme="light"] .editorial-status-grid summary,
+:root[data-theme="light"] .editorial-module-card > summary b,
+:root[data-theme="light"] .editorial-pattern-clues > details > summary,
+:root[data-theme="light"] .editorial-pattern-catalog > summary {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .result details > summary:hover {
+  color: #725017;
+}
+
+:root[data-theme="light"] .editorial-lead {
+  color: var(--gx-ink) !important;
+  border-color: var(--gx-accent);
+  background: linear-gradient(90deg, var(--gx-accent-soft), #c3a36604);
+}
+
+:root[data-theme="light"] :is(.editorial-main, .editorial-conditions article, .editorial-domains details, .editorial-status-grid details, .editorial-pair, .editorial-foundation-card, .editorial-foundation-grid article, .editorial-foundation-conclusion, .editorial-foundation-compact, .editorial-elements, .editorial-element-grid article, .editorial-pattern, .editorial-pattern-clues, .editorial-pattern-clues > details, .editorial-pattern-catalog, .editorial-module-section, .editorial-module-card, .editorial-hidden-grid > article, .editorial-evidence-grid > div, .editorial-hidden-grid details, .editorial-star-copy) {
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] :is(.editorial-conditions article, .editorial-domains details, .editorial-status-grid details, .editorial-foundation-grid article, .editorial-element-grid article, .editorial-pattern-clues > details, .editorial-module-card, .editorial-hidden-grid > article, .editorial-evidence-grid > div) {
+  background: var(--gx-surface-raised);
+}
+
+:root[data-theme="light"] :is(.editorial-pair, .editorial-foundation-card, .editorial-elements, .editorial-pattern, .editorial-module-section) {
+  background: linear-gradient(145deg, #f9f5eb, #f1f6f4 65%, var(--gx-surface-raised));
+}
+
+:root[data-theme="light"] .editorial-pair::before {
+  background: linear-gradient(180deg, #b08840, #53898b);
+}
+
+:root[data-theme="light"] :is(.editorial-foundation-conclusion, .editorial-foundation-compact, .editorial-pair-scene) {
+  background: linear-gradient(110deg, #eaf2ef, #f6f0e3);
+  border-color: #8bada359;
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .editorial-pair-scene summary,
+:root[data-theme="light"] .editorial-pattern-catalog > summary {
+  color: #386c6d;
+}
+
+:root[data-theme="light"] .editorial-pair-gate {
+  background: var(--gx-accent-soft);
+  border-color: #ac8d4d59;
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] :is(.editorial-conditions h5, .editorial-pair h5, .editorial-pair-gate b, .editorial-foundation-card h5, .editorial-foundation-grid b, .editorial-foundation-conclusion b, .editorial-foundation-compact b, .editorial-element-grid h5, .editorial-pattern-copy h5, .editorial-period h5, .editorial-module-card h5, .editorial-module-section h4, .editorial-evidence-grid b) {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .editorial-position-lead {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .editorial-element-title span {
+  background: #e7eeea;
+  color: #47705f;
+}
+
+:root[data-theme="light"] .editorial-pattern-catalog select,
+:root[data-theme="light"] .editorial-module-section select {
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .editorial-module-section label {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .editorial-pattern-catalog #editorial-pattern-reference:not(:empty) {
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .pattern-context-note {
+  background: #e9f0f5;
+  border-color: #5f8ba7;
+  color: #365b73 !important;
+}
+
+:root[data-theme="light"] .fate-assessment {
+  background: linear-gradient(150deg, #faf6ed, #f4f0e7);
+  border-color: #b5985d66;
+  box-shadow: inset 0 1px 0 #e0c58e77, 0 12px 35px #6a58310e;
+}
+
+:root[data-theme="light"] .fate-assessment > h3,
+:root[data-theme="light"] .pattern-heading h3,
+:root[data-theme="light"] .pattern-steps b {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .pattern-heading p,
+:root[data-theme="light"] .pattern-label,
+:root[data-theme="light"] .pattern-steps span {
+  color: var(--gx-muted) !important;
+}
+
+:root[data-theme="light"] .pattern-steps > div,
+:root[data-theme="light"] .pattern-audit > div {
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .pattern-variation {
+  border-color: #6794b3;
+  background: #e9f1f7;
+}
+
+:root[data-theme="light"] .pattern-variation strong,
+:root[data-theme="light"] .pattern-audit span {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .pattern-warning {
+  border-color: #b48945;
+  background: #f8edda;
+}
+
+:root[data-theme="light"] .pattern-audit b.is-pass { color: #247d60; }
+:root[data-theme="light"] .pattern-audit b.is-fail { color: #9c632e; }
+:root[data-theme="light"] .pattern-audit small { color: var(--gx-muted) !important; }
+
+:root[data-theme="light"] .cycle.selected {
+  background: var(--gx-accent-soft);
+  border-top-color: var(--gx-accent);
+  box-shadow: inset 0 0 24px #c6a57508;
+}
+
+:root[data-theme="light"] .cycle:hover {
+  box-shadow: 0 8px 20px #97723d18;
+}
+
+:root[data-theme="light"] .year-grid > article:has(details[open]) {
+  border-color: #ad8b4966;
+  box-shadow: 0 10px 30px #6a583114;
+}
+
+:root[data-theme="light"] .year-grid summary { color: var(--gx-accent); }
+
+/* Saved profiles, time-period controls, and export dialog. */
+:root[data-theme="light"] .bw-tools button,
+:root[data-theme="light"] #bw-periods button,
+:root[data-theme="light"] .bw-overview button,
+:root[data-theme="light"] .bw-export-dialog button,
+:root[data-theme="light"] .element-space button,
+:root[data-theme="light"] .life-journal button {
+  background: var(--gx-surface-raised);
+  color: var(--gx-accent);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] :is(.bw-tools button, #bw-periods button, .bw-overview button, .element-space button, .life-journal button):hover {
+  background: var(--gx-accent-soft);
+  border-color: #b5985d77;
+}
+
+:root[data-theme="light"] .bw-tools details,
+:root[data-theme="light"] .bw-switch,
+:root[data-theme="light"] #bw-profile-list article,
+:root[data-theme="light"] .bw-star-map details,
+:root[data-theme="light"] .bw-symbols span,
+:root[data-theme="light"] .bw-god-cards details {
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .bw-tools details,
+:root[data-theme="light"] .bw-god-cards details {
+  background: var(--gx-surface-soft);
+}
+
+:root[data-theme="light"] .bw-tools input[type="checkbox"] {
+  accent-color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .bw-tools #bw-notice {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .bw-table-scroll th:first-child {
+  background: var(--gx-surface-soft);
+}
+
+:root[data-theme="light"] .bw-strip {
+  scrollbar-color: #b99c66 #efeadf;
+}
+
+:root[data-theme="light"] .bw-strip button[aria-pressed="true"] {
+  outline-color: var(--gx-accent);
+  background: var(--gx-accent-soft) !important;
+}
+
+:root[data-theme="light"] .bw-strip small { color: var(--gx-muted); }
+:root[data-theme="light"] .bw-period-reading > .guide-paragraph { border-color: #b99c6680; }
+:root[data-theme="light"] .bw-column { background: #c09b551e; }
+:root[data-theme="light"] .bw-column i { background: linear-gradient(#cda967, #956923); }
+
+:root[data-theme="light"] .bw-export-dialog {
+  background: var(--gx-surface-raised);
+  color: var(--gx-ink);
+  border-color: var(--gx-border);
+  box-shadow: 0 24px 90px #352a2333;
+}
+
+:root[data-theme="light"] .bw-export-dialog::backdrop { background: #342d265c; }
+:root[data-theme="light"] .bw-export-dialog a {
+  background: var(--gx-accent-soft);
+  color: var(--gx-accent);
+}
+
+/* Personal observation book, including generated comparisons and consent row. */
+:root[data-theme="light"] .life-journal p {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .life-journal #journal-form,
+:root[data-theme="light"] .life-journal .journal-analysis {
+  background: var(--gx-surface-soft);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .life-journal input,
+:root[data-theme="light"] .life-journal select,
+:root[data-theme="light"] .life-journal textarea {
+  color: var(--gx-ink);
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] #journal-list article {
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] #journal-status {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] #journal-result {
+  color: var(--gx-ink);
+  background: var(--gx-surface-raised);
+}
+
+:root[data-theme="light"] .life-journal .journal-financial-consent {
+  color: var(--gx-ink);
+  background: var(--gx-accent-soft);
+  border-color: #b5985d66;
+}
+
+:root[data-theme="light"] .life-journal .journal-financial-consent a {
+  color: var(--gx-accent);
+}
+
+/* Five-element space: pale sage atmosphere, clear directional ink. */
+:root[data-theme="light"] .element-map {
+  background: radial-gradient(ellipse at 24% 45%, #aac9b534, transparent 65%), linear-gradient(135deg, #f4f7f1, #fbf8f0);
+}
+
+:root[data-theme="light"] .em-heading small,
+:root[data-theme="light"] .em-heading p,
+:root[data-theme="light"] #space-state,
+:root[data-theme="light"] .em-aside > small,
+:root[data-theme="light"] .em-aside p,
+:root[data-theme="light"] .em-aside .em-note,
+:root[data-theme="light"] .em-method,
+:root[data-theme="light"] .em-direction span,
+:root[data-theme="light"] .em-center span {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .em-tag {
+  color: #4c7561;
+  border-color: #839e8e66;
+  background: #e9f0e6;
+}
+
+:root[data-theme="light"] .em-segment,
+:root[data-theme="light"] .em-date {
+  border-color: var(--gx-border);
+  background: var(--gx-surface-raised);
+}
+
+:root[data-theme="light"] .element-map button {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .element-map button[aria-pressed="true"]:not(.em-node) {
+  background: #dbe9dd;
+  color: #2f6249;
+}
+
+:root[data-theme="light"] .em-date input {
+  color-scheme: light;
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .element-map .em-node {
+  color: var(--tone);
+}
+
+:root[data-theme="light"] .em-node span,
+:root[data-theme="light"] .em-node b {
+  text-shadow: 0 1px 10px #fffffff5, 0 0 18px #fffffff0;
+}
+
+:root[data-theme="light"] .em-node::before,
+:root[data-theme="light"] .em-node::after {
+  opacity: .58;
+}
+
+:root[data-theme="light"] .element-map .em-node svg {
+  filter: drop-shadow(0 0 5px color-mix(in srgb, var(--tone) 22%, transparent));
+}
+
+:root[data-theme="light"] .em-node[aria-pressed="true"]::before {
+  filter: blur(7px);
+}
+
+:root[data-theme="light"] .em-center {
+  background: radial-gradient(ellipse, #f8f9f0db, transparent 72%);
+}
+
+:root[data-theme="light"] .em-center strong,
+:root[data-theme="light"] .em-route {
+  color: var(--gx-ink);
+}
+
+:root[data-theme="light"] .em-guide { stroke: #69907924; }
+:root[data-theme="light"] .em-link > path { stroke: #568367; }
+:root[data-theme="light"] .em-link text,
+:root[data-theme="light"] .em-energy text {
+  fill: #416452;
+  stroke: #f4f7f1;
+}
+
+:root[data-theme="light"] .em-aside {
+  background: #ffffffb3;
+  border-color: #8ba28a4d;
+  box-shadow: 0 12px 35px #52704708;
+}
+
+:root[data-theme="light"] .em-route,
+:root[data-theme="light"] .em-editorial,
+:root[data-theme="light"] .em-method {
+  border-color: #829a8040;
+}
+
+:root[data-theme="light"] .em-route small,
+:root[data-theme="light"] .em-bars strong {
+  color: var(--gx-muted);
+}
+
+:root[data-theme="light"] .em-direction button {
+  border-color: #829a8059;
+}
+
+:root[data-theme="light"] .em-bars i {
+  background: #899b7926;
+}
+
+:root[data-theme="light"] .em-editorial h5,
+:root[data-theme="light"] .em-editorial summary {
+  color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .em-editorial details,
+:root[data-theme="light"] .em-flow-cases p {
+  background: #eef3eb;
+  border-color: #829a8040;
+}
+
+:root[data-theme="light"] .em-flow-cases p:last-child {
+  background: #f7ede4;
+}
+
+/* Ten-god bars keep the paired hue families and readable daylight contrast. */
+:root[data-theme="light"] .specific-bars button {
+  background: var(--gx-surface-raised);
+  border-color: var(--gx-border);
+}
+
+:root[data-theme="light"] .specific-host [aria-pressed="true"] {
+  background: var(--gx-accent-soft);
+  outline-color: var(--gx-accent);
+}
+
+:root[data-theme="light"] .specific-meter {
+  background: #a69b8829;
+}
+
+:root[data-theme="light"] .specific-bars button[data-specific-god="比肩"] { --specific-fill: #318e81; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="劫财"] { --specific-fill: #247c88; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="食神"] { --specific-fill: #b58a3d; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="伤官"] { --specific-fill: #bd6d52; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="正财"] { --specific-fill: #9b8b40; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="偏财"] { --specific-fill: #b77635; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="正官"] { --specific-fill: #557faa; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="七杀"] { --specific-fill: #736bb2; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="正印"] { --specific-fill: #8e659d; }
+:root[data-theme="light"] .specific-bars button[data-specific-god="偏印"] { --specific-fill: #a4618d; }

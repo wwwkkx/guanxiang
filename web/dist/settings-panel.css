@@ -1,0 +1,124 @@
+/* Isolate the settings sheet from the legacy full-width form controls. */
+#gx-settings-sheet{
+ --settings-row:color-mix(in srgb,var(--gx-field,#0b1523) 70%,transparent);
+ --settings-accent:var(--gx-accent,#d5ab64);
+ box-sizing:border-box;width:min(92vw,560px);max-width:100%;height:100dvh;
+ max-height:100dvh;margin:0 0 0 auto;padding:0;overflow:hidden;
+ grid-template-rows:auto minmax(0,1fr) auto;
+}
+#gx-settings-sheet[open]{display:grid}
+#gx-settings-sheet .gx-sheet-heading{
+ min-width:0;gap:16px;margin:0;padding:24px 24px 20px;
+ align-items:flex-start;
+}
+#gx-settings-sheet .gx-sheet-heading>div{min-width:0}
+#gx-settings-sheet .gx-sheet-heading h2{font-size:23px;line-height:1.4;overflow-wrap:anywhere}
+#gx-settings-sheet .gx-sheet-heading p{margin:8px 0 0;font-size:13px;line-height:1.65}
+#gx-settings-sheet .gx-sheet-close{
+ flex:0 0 44px;box-sizing:border-box;width:44px;height:44px;min-height:44px;
+ margin:0;padding:0;border-radius:50%;
+}
+#gx-settings-sheet .gx-sheet-content{
+ min-width:0;min-height:0;margin:0;padding:20px 20px 24px 24px;
+ overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;
+ scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--gx-muted,#8998a7) transparent;
+}
+#gx-settings-sheet .gx-sheet-content::-webkit-scrollbar{width:6px}
+#gx-settings-sheet .gx-sheet-content::-webkit-scrollbar-track{background:transparent}
+#gx-settings-sheet .gx-sheet-content::-webkit-scrollbar-thumb{background:#8b96a566;border-radius:99px}
+#gx-settings-sheet #bw-settings{
+ min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;
+}
+#gx-settings-sheet .bw-settings-group{min-width:0;margin:0 0 22px;padding:0}
+#gx-settings-sheet .bw-settings-group h3{
+ margin:0 0 10px;padding:0 4px;font-size:13px;line-height:1.5;
+ color:var(--muted);font-weight:500;letter-spacing:.06em;
+}
+#gx-settings-sheet .bw-settings-rows{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--settings-row)}
+#gx-settings-sheet .bw-switch{
+ display:grid!important;grid-template-columns:minmax(0,1fr) 44px;align-items:center;
+ min-width:0;min-height:64px;gap:16px;margin:0;padding:15px 16px;
+ border:0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45;
+ cursor:pointer;-webkit-tap-highlight-color:transparent;
+}
+#gx-settings-sheet .bw-switch:last-child{border-bottom:0}
+#gx-settings-sheet .bw-switch-copy{display:block;min-width:0;overflow-wrap:anywhere}
+#gx-settings-sheet .bw-switch-title{display:block;color:var(--ink);font-weight:500}
+#gx-settings-sheet .bw-switch-copy small{
+ display:block;margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.65;
+ font-variant-numeric:tabular-nums;
+}
+#gx-settings-sheet input[type=checkbox]{
+ box-sizing:border-box;min-height:0;margin:0;padding:0;flex:none;
+ cursor:pointer;accent-color:var(--settings-accent);box-shadow:none;
+}
+#gx-settings-sheet input[role=switch]{
+ appearance:none;-webkit-appearance:none;position:relative;display:block;
+ width:44px;height:26px;min-width:44px;min-height:26px;padding:3px;
+ border:1px solid var(--gx-muted,#8998a7);border-radius:99px;
+ background:var(--gx-surface-raised,#273646);outline:none;
+}
+#gx-settings-sheet input[role=switch]::before{
+ content:"";display:block;width:18px;height:18px;border-radius:50%;
+ background:var(--gx-muted,#b6c5d2);transform:translateX(0);
+}
+#gx-settings-sheet input[role=switch]:checked{border-color:var(--settings-accent);background:var(--settings-accent)}
+#gx-settings-sheet input[role=switch]:checked::before{background:#fffdf9;transform:translateX(18px)}
+#gx-settings-sheet :is(input,button,summary):focus-visible{outline:2px solid var(--settings-accent);outline-offset:4px;box-shadow:none}
+#gx-settings-sheet #bw-settings>details{
+ margin:0;padding:0;border:1px solid var(--line);border-radius:16px;
+ background:var(--settings-row);overflow:clip;
+}
+#gx-settings-sheet #bw-settings>details>summary{
+ min-height:56px;padding:17px 16px;color:var(--ink);font-size:14px;line-height:1.5;cursor:pointer;
+}
+#gx-settings-sheet #bw-star-count{display:inline-block;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+#gx-settings-sheet #bw-settings>details>p{margin:0;padding:0 16px 12px;color:var(--muted);font-size:12px;line-height:1.75}
+#gx-settings-sheet .bw-star-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0 12px 14px}
+#gx-settings-sheet .bw-star-options label{
+ display:flex;align-items:center;gap:9px;min-width:0;min-height:44px;
+ margin:0;padding:10px 9px;border:1px solid var(--line);border-radius:10px;
+ color:var(--ink);font-size:13px;line-height:1.5;cursor:pointer;
+}
+#gx-settings-sheet .bw-star-options input[type=checkbox]{width:18px;height:18px;min-width:18px;min-height:18px}
+#gx-settings-sheet .bw-star-options span{min-width:0;overflow-wrap:anywhere}
+#gx-settings-sheet .gx-settings-footer{
+ min-width:0;padding:12px 24px calc(20px + env(safe-area-inset-bottom,0px));
+ border-top:1px solid var(--line);background:var(--gx-sheet-bg,#13202ef5);
+}
+#gx-settings-sheet .gx-settings-status{min-height:20px;margin:0 0 10px;font-size:12px;line-height:1.6;color:var(--muted)}
+#gx-settings-sheet .gx-settings-actions{display:grid;grid-template-columns:1fr 1.5fr;gap:12px}
+#gx-settings-sheet .gx-settings-actions button{
+ min-width:0;min-height:46px;margin:0;padding:11px 14px;
+ border:1px solid var(--line);border-radius:12px;background:transparent;
+ color:var(--ink);font:inherit;font-size:14px;line-height:1.5;text-align:center;cursor:pointer;
+}
+#gx-settings-sheet .gx-settings-actions #bw-settings-save{background:var(--settings-accent);border-color:var(--settings-accent);color:#1d2630;font-weight:600}
+html[data-theme=light] #gx-settings-sheet{--settings-row:#f6f3ed;--settings-accent:#956c29}
+html[data-theme=light] #gx-settings-sheet .gx-settings-actions #bw-settings-save{background:#d4b179;border-color:#d4b179}
+@media(max-width:650px){
+ #gx-settings-sheet{
+  width:calc(100% - 16px);max-width:calc(100% - 16px);height:auto;
+  max-height:calc(100dvh - 20px);margin:auto 8px 8px;border-radius:24px;
+ }
+ #gx-settings-sheet .gx-sheet-heading{padding:20px 18px 16px;gap:12px}
+ #gx-settings-sheet .gx-sheet-heading h2{font-size:20px}
+ #gx-settings-sheet .gx-sheet-content{padding:16px 12px 20px 18px}
+ #gx-settings-sheet .bw-switch{gap:12px;padding:13px 14px;font-size:14px;min-height:60px}
+ #gx-settings-sheet .gx-settings-footer{padding:12px 18px calc(16px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-height:500px){
+ #gx-settings-sheet .gx-sheet-heading{padding-top:12px;padding-bottom:12px}
+ #gx-settings-sheet .gx-sheet-heading p{display:none}
+ #gx-settings-sheet .gx-settings-footer{padding-top:8px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+ #gx-settings-sheet .gx-settings-status{margin-bottom:6px}
+}
+@media(hover:hover) and (pointer:fine){
+ #gx-settings-sheet :is(.bw-switch,.bw-star-options label):hover{background:color-mix(in srgb,var(--settings-accent) 7%,transparent)}
+ #gx-settings-sheet .gx-settings-actions button:hover{filter:brightness(1.06)}
+}
+@media(forced-colors:active){
+ #gx-settings-sheet input[role=switch]{appearance:auto;-webkit-appearance:auto;width:20px;height:20px;min-width:20px;min-height:20px;padding:0;background:Canvas;border:1px solid ButtonText}
+ #gx-settings-sheet input[role=switch]::before{display:none}
+ #gx-settings-sheet .gx-settings-actions #bw-settings-save{color:ButtonText;background:ButtonFace;border-color:ButtonText}
+}

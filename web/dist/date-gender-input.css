@@ -1,0 +1,16 @@
+/* Birth controls share the active day/night palette and preserve the form contract. */
+#birth-form .birth-date-time > div { min-width:0; }
+#birth-form .birth-date-time input { font-variant-numeric:tabular-nums; }
+#birth-form .birth-input-help { margin:5px 0 0;color:var(--gx-muted,var(--muted));font-size:11px;line-height:1.6; }
+#birth-form .birth-input-error:not([hidden]) { margin:6px 0 0;color:var(--gx-accent,var(--red));font-size:12px;line-height:1.7; }
+#birth-form .birth-gender { min-width:0;padding:0;border:0;margin:16px 0 0; }
+#birth-form .birth-gender legend { padding:0;margin:0 0 7px;font-size:14px;color:var(--gx-ink,var(--ink)); }
+#birth-form .birth-gender legend small { margin-left:6px;color:var(--gx-muted,var(--muted));font-size:12px; }
+#birth-form .birth-gender-options { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px; }
+#birth-form .birth-gender-choice { display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0;padding:11px 16px;border:1px solid var(--gx-border,var(--line));border-radius:8px;background:var(--gx-field,var(--hi));color:var(--gx-ink,var(--ink));font-size:15px;cursor:pointer; }
+#birth-form .birth-gender-choice input { flex:0 0 18px;width:18px;height:18px;min-height:0;margin:0;padding:0;accent-color:var(--gx-accent,var(--red));cursor:pointer;box-shadow:none; }
+#birth-form .birth-gender-choice:hover { border-color:var(--gx-accent,var(--red)); }
+#birth-form .birth-gender-choice:has(input:checked) { border-color:var(--gx-accent,var(--red));background:var(--gx-accent-soft,#dbb57322); }
+#birth-form .birth-gender-choice:focus-within { outline:2px solid var(--gx-accent,var(--red));outline-offset:3px; }
+#birth-form .birth-gender-choice:has(input[aria-invalid="true"]) { border-color:var(--gx-accent,var(--red)); }
+#birth-form #gender[hidden] { display:none!important; }

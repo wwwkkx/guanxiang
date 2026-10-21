@@ -1,0 +1,10 @@
+/* One selected appearance, no duplicate checkmarks or hover-only menus. */
+.gx-theme-header{gap:12px}.gx-theme-header .brand{flex-shrink:0}
+#gx-theme-control{display:inline-flex;flex:none;margin-left:auto;padding:3px;gap:2px;border:1px solid var(--gx-border,#596174);background:var(--gx-field,#142030);border-radius:999px;font:500 13px/1.4 system-ui,sans-serif}
+#gx-theme-control button{appearance:none;display:grid;place-items:center;min-width:32px;min-height:36px;margin:0;padding:6px 9px;border:0;border-radius:999px;background:transparent;color:var(--gx-muted,#aab5c5);font:inherit;cursor:pointer;box-shadow:none;letter-spacing:0;touch-action:manipulation;user-select:none}
+#gx-theme-control button[aria-checked=true]{background:var(--gold,#d4b179);color:#282015;box-shadow:0 1px 4px #0002}
+#gx-theme-control button:focus-visible{outline:2px solid var(--gold,#d4b179);outline-offset:2px}
+@media(hover:hover) and (pointer:fine){#gx-theme-control button:not([aria-checked=true]):hover{background:var(--gx-control-hover,#53607833);color:var(--gx-ink,#eee)}}
+@media(max-width:1120px){.gx-theme-header .method{display:none}}
+@media(max-width:700px){.gx-theme-header{gap:8px;padding-left:16px;padding-right:16px}#gx-theme-control button{min-height:36px;padding:6px 8px}.gx-theme-header .account-entry{padding:8px 10px;font-size:12px}.gx-theme-header .account-entry:before{display:none}.page-header.gx-theme-header .brand{margin-left:auto}.page-header.gx-theme-header #gx-theme-control{margin-left:0}}
+@media(max-width:380px){.gx-theme-header .brand small{display:none}.gx-theme-header .brand{gap:7px}.gx-theme-header .seal{width:32px;height:32px}.gx-theme-header .brand b{font-size:16px;letter-spacing:.15em}.page-header.gx-theme-header{flex-wrap:wrap}.page-header.gx-theme-header .back-link{font-size:12px}.page-header.gx-theme-header .brand{margin-left:0}#gx-theme-control button{min-width:29px;padding:6px}}

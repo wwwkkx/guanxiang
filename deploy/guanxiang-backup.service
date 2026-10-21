@@ -1,0 +1,13 @@
+[Unit]
+Description=Back up Guanxiang production database to Tencent COS
+After=guanxiang-production.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+EnvironmentFile=/etc/guanxiang/cos.env
+Environment=DATABASE_PATH=/home/ubuntu/guanxiang-prod/data/guanxiang.sqlite
+ExecStart=/home/ubuntu/guanxiang-prod/bin/node /home/ubuntu/guanxiang-prod/tools/backup-to-cos.mjs
+NoNewPrivileges=true
+PrivateTmp=true

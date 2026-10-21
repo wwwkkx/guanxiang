@@ -1,0 +1,330 @@
+/* One geometry for both appearances; only the local palette changes. */
+:root[data-theme] .place-field {
+  --place-bg: #0b1523;
+  --place-panel: #152234;
+  --place-text: #f5f2e9;
+  --place-muted: #b6c5d2;
+  --place-border: #6d829d66;
+  --place-accent: #dcb577;
+  --place-ring: #dcb57724;
+  --place-hover: #dcb57712;
+  --place-button: #dcb577;
+  --place-button-hover: #e6c58e;
+  --place-button-ink: #241e16;
+  --place-shadow: 0 16px 40px #0005;
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
+:root[data-theme="light"] .place-field {
+  --place-bg: #ffffff;
+  --place-panel: #fffdf9;
+  --place-text: #28313b;
+  --place-muted: #626b76;
+  --place-border: #c5c6bf;
+  --place-accent: #a17b37;
+  --place-ring: #a17b3724;
+  --place-hover: #b88a3c10;
+  --place-button: #e6cc99;
+  --place-button-hover: #ecd7ad;
+  --place-button-ink: #32271a;
+  --place-shadow: 0 16px 40px #54482b22;
+}
+
+:root[data-theme] .place-field .place-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 48px;
+  min-width: 0;
+  min-height: 46px;
+  border: 1px solid var(--place-border);
+  border-radius: 10px;
+  background: var(--place-bg);
+  overflow: hidden;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+
+:root[data-theme] .place-field .place-search:focus-within {
+  border-color: var(--place-accent);
+  box-shadow: 0 0 0 3px var(--place-ring);
+}
+
+:root[data-theme] .place-field .place-search > input#place {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 13px;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  color: var(--place-text);
+  font: inherit;
+  appearance: none;
+}
+
+:root[data-theme] .place-field .place-search > input#place:focus,
+:root[data-theme] .place-field .place-search > input#place:focus-visible {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+:root[data-theme] .place-field .place-search > input#place::placeholder {
+  color: var(--place-muted);
+  opacity: .85;
+}
+
+:root[data-theme] .place-field .place-search > button#place-btn {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 8px;
+  border: 0;
+  border-left: 1px solid var(--place-border);
+  border-radius: 0;
+  background: var(--place-button);
+  color: var(--place-button-ink) !important;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: background-color .16s ease;
+}
+
+:root[data-theme] .place-field .place-search > button#place-btn:hover {
+  background: var(--place-button-hover);
+}
+
+:root[data-theme] .place-field .place-search > button#place-btn:focus-visible {
+  outline: 2px solid var(--place-button-ink);
+  outline-offset: -5px;
+}
+
+:root[data-theme] .place-field .place-search > button#place-btn:disabled {
+  cursor: wait;
+  opacity: .75;
+}
+
+:root[data-theme] .place-field #place-results.place-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  width: 100%;
+  min-width: 0;
+  max-height: min(348px, 52vh);
+  margin: 0;
+  padding: 5px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--place-border) transparent;
+  border: 1px solid var(--place-border);
+  border-radius: 12px;
+  background: var(--place-panel);
+  color: var(--place-text);
+  box-shadow: var(--place-shadow);
+}
+
+:root[data-theme] .place-field #place-results.place-results[hidden] {
+  display: none;
+}
+
+:root[data-theme] .place-field .place-results-heading {
+  margin: 0 7px 3px;
+  padding: 7px 3px 8px;
+  border-bottom: 1px solid var(--place-border);
+  color: var(--place-muted);
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme] .place-field .place-results .place-option {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--place-text);
+  box-shadow: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: background-color .12s ease;
+}
+
+:root[data-theme] .place-field .place-results .place-option + .place-option {
+  margin-top: 2px;
+}
+
+:root[data-theme] .place-field .place-results .place-option:hover,
+:root[data-theme] .place-field .place-results .place-option.is-active,
+:root[data-theme] .place-field .place-results .place-option[aria-selected="true"] {
+  background: var(--place-hover);
+}
+
+:root[data-theme] .place-field .place-results .place-option:focus-visible {
+  background: var(--place-hover);
+  outline: 2px solid var(--place-accent);
+  outline-offset: -2px;
+}
+
+:root[data-theme] .place-field .place-results .place-option b.place-name {
+  display: block;
+  color: var(--place-text);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+:root[data-theme] .place-field .place-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+:root[data-theme] .place-field .place-kind {
+  flex: 0 0 auto;
+  color: var(--place-muted);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+:root[data-theme] .place-field .place-region-hint {
+  display: block;
+  margin-top: 4px;
+  color: var(--place-text);
+  font-size: 12px;
+}
+
+:root[data-theme] .place-field .place-results .place-option small.place-admin {
+  display: block;
+  margin-top: 2px;
+  color: var(--place-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+:root[data-theme] .place-field .place-results .place-option span.place-meta {
+  display: block;
+  margin-top: 3px;
+  color: var(--place-muted);
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme] .place-field .place-state {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  min-width: 0;
+  padding: 15px 13px;
+  color: var(--place-muted);
+}
+
+:root[data-theme] .place-field .place-state-icon {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  color: var(--place-accent);
+  font: 600 17px/18px sans-serif;
+  text-align: center;
+}
+
+:root[data-theme] .place-field .place-state.is-loading .place-state-icon,
+:root[data-theme] .place-field .place-state-icon.is-loading {
+  border: 2px solid var(--place-ring);
+  border-top-color: var(--place-accent);
+  border-radius: 50%;
+  animation: place-search-spin .75s linear infinite;
+}
+
+:root[data-theme] .place-field .place-state-copy {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme] .place-field .place-state-copy > strong {
+  display: block;
+  color: var(--place-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+:root[data-theme] .place-field .place-state-copy > small {
+  display: block;
+  margin-top: 3px;
+  color: var(--place-muted);
+  font-size: 12px;
+}
+
+:root[data-theme] .place-field .place-results .place-more {
+  display: block;
+  width: 100%;
+  min-height: 39px;
+  margin: 3px 0 0;
+  padding: 8px 12px;
+  border: 0;
+  border-top: 1px solid var(--place-border);
+  border-radius: 0 0 8px 8px;
+  background: transparent;
+  color: var(--place-accent);
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: normal;
+  text-align: center;
+  cursor: pointer;
+}
+
+:root[data-theme] .place-field .place-results .place-more:hover {
+  background: var(--place-hover);
+}
+
+:root[data-theme] .place-field .place-results .place-more:focus-visible {
+  outline: 2px solid var(--place-accent);
+  outline-offset: -3px;
+}
+
+@keyframes place-search-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 380px) {
+  :root[data-theme] .place-field .place-search { grid-template-columns: minmax(0, 1fr) 44px; }
+  :root[data-theme] .place-field .place-search > input#place { padding-left: 10px; padding-right: 8px; }
+  :root[data-theme] .place-field .place-results .place-option { padding: 10px; }
+  :root[data-theme] .place-field .place-state { padding: 13px 10px; gap: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme] .place-field .place-search,
+  :root[data-theme] .place-field .place-search > button#place-btn,
+  :root[data-theme] .place-field .place-results .place-option { transition: none; }
+  :root[data-theme] .place-field .place-state-icon { animation: none; }
+}

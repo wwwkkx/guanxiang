@@ -1,0 +1,16 @@
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { buildEditorialManifest } from '../server/src/editorial-manifest.mjs';
+const source=JSON.parse(readFileSync(new URL('../server/content/editorial-copy.json',import.meta.url),'utf8'));
+const manifest=buildEditorialManifest(source);
+const template=readFileSync(new URL('./editorial-loader-template.js',import.meta.url),'utf8');
+const cacheRevision=createHash('sha256').update(JSON.stringify(source)).update(readFileSync(new URL('../web/dist/editorial-policy.js',import.meta.url))).digest('hex').slice(0,24);
+const output=template.replace('/*__EDITORIAL_MANIFEST__*/null',JSON.stringify(manifest)).replace('/*__PUBLIC_CACHE_REVISION__*/null',JSON.stringify(cacheRevision));
+if(output===template)throw Error('Editorial loader manifest marker is missing');
+const bytes=Buffer.byteLength(output);
+if(bytes>80_000)throw Error(`Editorial startup loader exceeds 80 KB: ${bytes}`);
+const policyUrl=new URL('../web/dist/editorial-policy.js',import.meta.url);
+const initialCoreBytes=bytes+(existsSync(policyUrl)?readFileSync(policyUrl).length:0);
+if(initialCoreBytes>80_000)throw Error(`Editorial catalog and safety core exceed 80 KB: ${initialCoreBytes}`);
+writeFileSync(new URL('../web/dist/editorial-loader.js',import.meta.url),output);
+console.log(JSON.stringify({loaderBytes:bytes,initialCoreBytes,manifestBytes:Buffer.byteLength(JSON.stringify(manifest)),rawCopyBytes:existsSync(new URL('../web/dist/editorial-copy.js',import.meta.url))?readFileSync(new URL('../web/dist/editorial-copy.js',import.meta.url)).length:0}));

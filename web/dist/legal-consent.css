@@ -1,0 +1,4 @@
+.consent-line{display:flex;align-items:flex-start;gap:10px;margin:18px 0 4px;padding:12px;background:#9f793012;border:1px solid #7b5d2738;font-size:13px;line-height:1.7}
+.consent-line input,.ai-consent input{width:18px;height:18px;min-height:18px;flex:none;margin:3px 0 0;accent-color:#a33129}
+.consent-line a{color:#8d312b;text-decoration:underline;text-underline-offset:3px}
+footer{flex-wrap:wrap;gap:10px}footer a{color:inherit;text-underline-offset:3px}

@@ -1,0 +1,20 @@
+[Unit]
+Description=Guanxiang production website
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/guanxiang-prod/current/server
+EnvironmentFile=/etc/guanxiang/production.env
+EnvironmentFile=/etc/guanxiang/resend.env
+ExecStart=/home/ubuntu/guanxiang-prod/bin/node src/server.mjs
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
