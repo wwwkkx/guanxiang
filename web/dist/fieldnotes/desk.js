@@ -122,11 +122,16 @@
     translate(nav);
   }
   function panelShell(html,kind='') {return `<section class="spread ${kind}" aria-label="訪談校讀">${html}</section>`;}
+  // Keep the illustration node for the life of this tab. Recreating an img
+  // on each reset can require another fetch after a browser cache eviction.
+  // This node never contains any of the speaker's text.
+  const plate=document.createElement('figure');
+  plate.className='plate';
+  plate.innerHTML='<img alt="一隻手指向紙上的一行，訪談者在錄音機旁提筆記下" src="fieldnotes/teaching.jpg" width="1254" height="1254"><figcaption>虛構訪談練習　人物為插畫</figcaption>';
   function pickup(){
     const f=frame,s=E.samples.find(x=>x.id===f.sample);
     const sourceLabel=s?s.dialect+'原話':'自擬原話';
     const hit=s?.key||f.evidence.qualifiers[0]?.text||f.evidence.words[0]?.text;
-    const visual=`<figure class="plate"><img alt="一隻手指向紙上的一行，訪談者在錄音機旁提筆記下" src="fieldnotes/teaching.jpg" width="1254" height="1254"><figcaption>虛構訪談練習　人物為插畫</figcaption></figure>`;
     const hasNext=s&&s.target===f.act;
     const text=`<div class="sheet">
       <div class="meta"><b>${icon('ask',19)} ${sourceLabel}</b>${bt('edit','改寫原句','text','pen')}</div>
@@ -136,9 +141,9 @@
         <div class="meta"><b>${icon('stack')} ${f.manual?'自選追問':'智能體建議'}　${E.labels[f.act]}</b>${bt('choose','換個問法','text','triage')}</div>
         <h2 data-verbatim>${esc(f.q)}</h2>
         <p class="fine">${hasNext?'下一步會展開預先編寫的講者回答。':'請自擬回答，智能體不會替講者發言。'}</p>
-        <div class="actions">${hasNext?bt('answer','讀取模擬追答','strong','read')+bt('type','自擬追答','text'):bt('type','填寫虛構追答','strong','pen')+bt('reset','返回範例','text')}</div>
+        <div class="actions">${hasNext?bt('answer','讀取模擬追答','strong','read')+bt('type','自擬追答','text'):bt('type','填寫虛構追答','strong','pen')+bt('reset','返回範例','text')}${s?'':bt('withdraw','停止並清除','text danger')}</div>
       </section></div>`;
-    return panelShell(visual+text);
+    return panelShell(text);
   }
   function contrast(p) {
     if(!p)return '';
@@ -232,6 +237,7 @@
     sceneBtns();
     const flag=frame.phase;
     panel.innerHTML=flag==='ask'?pickup():flag==='ready'?authorize():['review','hold'].includes(flag)?review():stopped();
+    if(flag==='ask')panel.firstElementChild.prepend(plate);
     translate(panel);
     const msg={ask:'已選出追問',review:'追答已加入，請核稿',hold:'追答需要再核實',ready:'已完成模擬核稿，請檢查用途',withdrawn:'已停止使用',stopped:'已停止校讀'};
     say(msg[flag],false);
@@ -377,7 +383,7 @@
       <p class="fine m-top">每類 12 句。八次因訊息稀少或分差小而改用開放提問，合計少中兩題。連同輸入檢查，全流程有 60 題吻合、10 題選了其他問法、2 題先行停止。例如「这名字是学校定的还是我们自己取的，我忘了。」被誤作涉及個資，根本沒有選題。題目和答案都由同一項目編寫，不能代表真實方言辨識或訪談成效。</p>
       <details><summary>一個選錯的例子</summary><p>「抄的時候漏下一個不字，那句話會反過來。」我們預設應先核對更正。模型首選為條件與例外，因分差小，改用開放提問。訪談者可以按「換個問法」選擇「原句更正」。</p></details>
       <h3>使用限制</h3>
-      <p>不連接遠端大模型，不讀取帳號、真實命盤或麥克風。篩查會漏判，不可輸入真人資料。下載的練習檔不會自動失效，必須另行回收。這裏沒有身份認證或防複製功能。</p>
+      <p>不連接遠端大模型，不讀取帳號、真實命盤或麥克風。篩查會漏判，不可輸入真人資料。若自擬練習中的講者不願繼續，請直接按「停止並清除」或「停止」，毋須等候系統判斷。下載的練習檔不會自動失效，必須另行回收。這裏沒有身份認證或防複製功能。</p>
       <div class="actions">${bt('trace','查看處理記錄','outline')}${bt('close','返回')}</div>`,'method');
   }
   function showPairs(){

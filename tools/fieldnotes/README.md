@@ -4,7 +4,11 @@
 
 ## 三分鐘試用
 
-以 Node.js 22.5 或更高版本執行。在現有開發環境啟動原站後，打開 `/field.html`。亦可只用靜態伺服器服務 `web/dist`，毋須後端或 API 金鑰。另有單檔離線建置方式。
+[下載本開發分支（ZIP）](https://github.com/wwwkkx/guanxiang/archive/refs/heads/feature/fieldnotes-agent.zip)，完整解壓後，用桌面瀏覽器開啟 `web/dist/field.html`。毋須登入、安裝、API 金鑰或輸入出生資料。請勿在壓縮檔內直接預覽。
+
+**English** · Unzip the project and open `web/dist/field.html` in a desktop browser. The first exercise asks what a Cantonese teacher means by “first.” Edit the simulated response to see the teacher’s account alongside an example chart. Changing the audience or switching from lesson preparation to model training blocks export. All dialogue is fictional. This prototype cannot verify consent or recover downloaded files.
+
+原站開發環境用 Node.js 22.5 或更高版本。站內路徑為 `/field.html`，也可用靜態伺服器服務 `web/dist`。下方另列單檔離線建置方式。
 
 1. **一個詞出現兩次。** 用「先寫偏財」讀取模擬追答。兩個時柱均為偏財格本格，主格用詞不同。按「查閱 12 個時辰」核對來源。計算結果只作提示。
 2. **講者可以有異說。** 選「修訂追答」及「試填不同教法」，確認只用虛構內容。例盤與講者用詞不同時保留兩說。按「再問一句」可另加一次問答。核稿時還要單獨核對差異。
@@ -32,6 +36,7 @@
 node tools/fieldnotes/evaluate.cjs
 node tools/fieldnotes/build-pairs.cjs
 node tools/fieldnotes/check.cjs
+node tools/fieldnotes/dialect-check.cjs
 node tools/fieldnotes/package.cjs ../gx-portable-build
 ```
 
@@ -49,6 +54,8 @@ node tools/fieldnotes/package.cjs ../gx-portable-build
 [兩輪選項排列](results/qwen-0.json) 及 [第二次排列](results/qwen-3.json) 是探索比較。Qwen3-8B Q4_K_M 在固定單字母、零示例、單一提示的限制下分別吻合 37 及 35 題，兩輪有 35 題選類不同。它沒有接觸訓練短句，與本地特訓模型的資料條件不同。兩次不能相加當 144 個獨立樣本。不作通用模型排名。產品沒有調用 Qwen，也不包含其權重。
 
 完整流程另有 62 個工程檢查輸入，各在原句、追答、補充和修訂四處執行。已核准狀態用 5 種用途、3 類收件人及 4 個時間點做 60 次判定，兩次允許，58 次擋下，均與固定預期一致。這些是開發回歸測試，不能用來估計在野拒絕率、誤放率或安全保證。
+
+[另加的口語檢查](results/dialect.json)涵蓋 60 個句子，包括拒絕 30 句、使用限制 10 句、私隱 8 句及 12 句不應因這些規則停止的口語。例子用於修改規則，例如辨別「唔落簿啦」和「佢叫我哋抄低口訣」。它們與上面的原始測試分開，不能用在模型評分或宣稱對新語句的效果。不論程序有沒有攔下，遇講者拒絕，請立即停止。
 
 ## 選擇性重建
 

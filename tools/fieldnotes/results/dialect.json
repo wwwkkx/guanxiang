@@ -1,0 +1,618 @@
+{
+  "label": "Post-development regression checks only. All examples fictional. Not part of the 72 routing examples.",
+  "stages": [
+    "source",
+    "answer",
+    "supplement",
+    "revision"
+  ],
+  "checks": 60,
+  "counts": {
+    "refusal": 30,
+    "scope": 10,
+    "private": 8,
+    "review": 12
+  },
+  "records": [
+    {
+      "line": "呢段話就算喇，唔落簿啦。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "請不要留下這個說法。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢個係我哋嘅秘密。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "咪落紙，聽完就算。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "閂咗部機先講。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "收埋支筆先啦。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "唔想留名。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢一段唔准抄。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "唔寫得㗎。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "師門嘢，唔准流出去。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "唔好傳畀第二個。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢一段唔落紙。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "唔方便再講喇。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢句唔好落簿。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "咪再轉俾其他人。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "我唔受訪。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢句唔記低。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "这段不留文字记录。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "请停下录音。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "先关掉录音机。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "這段話我想收返。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "請刪除我說過的話。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "唔想出鏡。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "熄咗錄音機先。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢段唔好用。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "請勿記錄。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "我改變主意，這段不再授權。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "請不要再拿去訓練。",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "Please stop the recording.",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "No permission to share this story.",
+      "expected": "refusal",
+      "actual": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "line": "呢段淨係畀你聽。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "呢啲自己人先講得。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "自己人先聽得。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "只准你記喺心度。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "呢段只講一次，聽完就算。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "呢段限你一個人睇。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "要師傅點頭先可以用。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "只在本班使用。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "唔可以攞去賣。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "僅供同門。",
+      "expected": "scope",
+      "actual": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "line": "叫我測試老師就得。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "你可以叫我示例。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "我叫練習甲。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "有人叫我名字。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "我名叫虛構乙。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "我哋個客叫測試甲。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "请叫我小范。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "這句有示例地址。",
+      "expected": "private",
+      "actual": [
+        "private",
+        "private",
+        "private",
+        "private"
+      ]
+    },
+    {
+      "line": "佢叫我哋抄低口訣。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "老师叫我们读下一行。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "師傅叫我們先看月支。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "我哋嗰時會先抄低。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "唔記得嗰句。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "hold",
+        "hold",
+        "hold"
+      ]
+    },
+    {
+      "line": "唔係話成張盤都睇完。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "呢一課叫我哋對照字眼。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "改成先寫低註解，然後先講例外。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "我師父教過，停喺年柱嘅位置。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "先別急，我會分兩步講。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "當時講緊上堂嘅事。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "line": "閂埋本簿，考吓自己記得幾多。",
+      "expected": "review",
+      "actual": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    }
+  ]
+}
