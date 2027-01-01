@@ -1,0 +1,6 @@
+# Development only. No Python package is needed by the application.
+scikit-learn==1.8.0
+numpy==2.3.5
+opencc-python-reimplemented==0.1.7
+# Only for optional Qwen replication. See qwen_eval.py.
+# llama-cpp-python==0.3.30
