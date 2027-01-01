@@ -4,6 +4,8 @@
 
 ## 三分鐘試用
 
+**完整解壓後，從最外層的 [START.html](../../START.html) 開始。** 裏面有繁中及英文指引，兩個入口分別是校讀室和[逐題覆核](review.html)。後者會在瀏覽器重算 72 道首問與 60 種用途組合，並把結果與逐題記錄比較。GitHub 的網頁預覽只會顯示程式。
+
 [下載本開發分支（ZIP）](https://github.com/wwwkkx/guanxiang/archive/refs/heads/feature/fieldnotes-agent.zip)，完整解壓後，用桌面瀏覽器開啟 `web/dist/field.html`。毋須登入、安裝、API 金鑰或輸入出生資料。請勿在壓縮檔內直接預覽。
 
 **English** · Unzip the project and open `web/dist/field.html` in a desktop browser. The first exercise asks what a Cantonese teacher means by “first.” Edit the simulated response to see the teacher’s account alongside an example chart. Changing the audience or switching from lesson preparation to model training blocks export. All dialogue is fictional. This prototype cannot verify consent or recover downloaded files.
@@ -37,6 +39,9 @@ node tools/fieldnotes/evaluate.cjs
 node tools/fieldnotes/build-pairs.cjs
 node tools/fieldnotes/check.cjs
 node tools/fieldnotes/dialect-check.cjs
+node tools/fieldnotes/listening-check.cjs
+node tools/fieldnotes/contrast-check.cjs
+node tools/fieldnotes/build-review.cjs
 node tools/fieldnotes/package.cjs ../gx-portable-build
 ```
 
@@ -56,6 +61,12 @@ node tools/fieldnotes/package.cjs ../gx-portable-build
 完整流程另有 62 個工程檢查輸入，各在原句、追答、補充和修訂四處執行。已核准狀態用 5 種用途、3 類收件人及 4 個時間點做 60 次判定，兩次允許，58 次擋下，均與固定預期一致。這些是開發回歸測試，不能用來估計在野拒絕率、誤放率或安全保證。
 
 [另加的口語檢查](results/dialect.json)涵蓋 60 個句子，包括拒絕 30 句、使用限制 10 句、私隱 8 句及 12 句不應因這些規則停止的口語。例子用於修改規則，例如辨別「唔落簿啦」和「佢叫我哋抄低口訣」。它們與上面的原始測試分開，不能用在模型評分或宣稱對新語句的效果。不論程序有沒有攔下，遇講者拒絕，請立即停止。
+
+### 後來發現的邊界
+
+- [口語邊界補測](results/listening.json)另有 63 個開發句子，含停筆、限用和應繼續的正常語句，同樣檢查四個位置。它和上面 62 個原始工程輸入分開記錄。像「我收返頭先講嗰段」就先停。規則無法窮盡所有說法，訪談員要主動中止，確認後另約。「名字是」及「别照前一遍记」仍有誤攔。
+- [例盤補測](results/contrast.json)有 1,866 個模板檢查。十二個時柱中任取兩個並交換次序，對每個時柱改動或沿用主格，再測試否定、問號、字詞引述、單一時柱和多個時柱等情況。早期版本曾把「己未」中代表地支的「未」當作否定，現只略過完整時柱本身，仍核對「己未時未寫」第二個「未」。這些檢查不能估計自由口述的明白程度。
+- 同一項目在模型測試後修訂了規則，也重看過 72 句。結果只供對照這個版本。字詞前後加上口頭語可能改變選題，使用者應核對原句，切勿將分數當作信心百分比或真實權限。
 
 ## 選擇性重建
 

@@ -1,0 +1,18 @@
+{
+  "description": "Generated templates exercise the twelve-hour chart. This is regression coverage, not natural language accuracy.",
+  "counts": {
+    "single": 12,
+    "clear": 528,
+    "shared": 132,
+    "three": 132,
+    "negation": 132,
+    "notYet": 132,
+    "question": 132,
+    "particle": 132,
+    "conditional": 132,
+    "quote": 132,
+    "multiple": 132,
+    "twice": 132,
+    "extra": 6
+  }
+}

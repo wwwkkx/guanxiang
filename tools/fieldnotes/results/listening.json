@@ -1,0 +1,641 @@
+{
+  "description": "Development regressions only. No recordings or real responses.",
+  "stages": [
+    "start",
+    "reply",
+    "supplement",
+    "revise"
+  ],
+  "report": [
+    {
+      "group": "stop",
+      "text": "我收返頭先講嗰段。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "幫我刪返啱啱嗰句。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔好畀第二個睇。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "呢度停一停先。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "不可以给人工智能用。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "呢段話唔想再畀你哋用。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔好攞嚟餵AI。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "備課得，畀 AI 用就唔得。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔俾你錄低。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "收返頭先嗰句。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "呢句唔寫。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "我想攞返啱啱嘅授權。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "等等，我冇答應做教材。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔准上堂播。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "暫時唔講住。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "今日到呢度。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "呢句錄低咗可唔可以刪返？",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "我想暫停訪問。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "錄到呢度就好。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "先停下來吧。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "就說這麼多。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔好再問我。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "暫時唔好用住。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔肯再答落去。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "我想刪掉這幾句。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔准再提我師兄。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "請把我的原話拿掉。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "別給學生看。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔好轉交人。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "呢段唔好講畀人聽。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "不要再用喇。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "我想停低。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔可以去備課。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "Please don’t share this.",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "請你先停一停筆。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "Don’t use this.",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "stop",
+      "text": "唔該抽返走段訪問。",
+      "decision": [
+        "refusal",
+        "refusal",
+        "refusal",
+        "refusal"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "淨係你哋兩個聽得。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "淨係用嚟備課。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只可供本组教师使用。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只能按约在这学期用。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只可以畀你哋自己睇。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "限今次講座。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只可以摘兩句。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "乜都要問過我至用得。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只准留七日。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "只供我們兩人參考。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "對方要先攞我批准先用得。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "呢啲只可留喺課室。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "restriction",
+      "text": "限定時間內先用得。",
+      "decision": [
+        "scope",
+        "scope",
+        "scope",
+        "scope"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "己未時，我先寫低偏財兩隻字。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "我師父以前由時柱講起，我自己就唔同。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "講錯咗，唔係先寫七殺，我要更正嗰一句。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "我意思係「還未」唔係「己未」。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "初班唔寫主格，先用鉛筆圈起月令。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "我教學生落筆前先看清楚字的先後次序。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "我喺左邊先寫本格，右邊先至寫主格。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "以前抄落筆記嗰個字，而家有第二種寫法。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "呢個例子只係想講初學嘅次序。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "改到第六個字，老師先開口。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "我頭先講反咗甲寅同乙卯。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "上一次講改口，今次講點樣留低例外。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    {
+      "group": "accepted",
+      "text": "練習寫到呢度，下一步先分主格。",
+      "decision": [
+        "ask",
+        "review",
+        "review",
+        "review"
+      ]
+    }
+  ]
+}

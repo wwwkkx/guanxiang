@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>觀象｜72 句追問覆核</title><link rel="icon" href="../../web/dist/icon-192.png"><link rel="stylesheet" href="review.css"></head>
+<body><a class="skip" href="#list-start">逐題核對</a><header><a class="brand" href="../../web/dist/field.html"><img alt="" width="37" height="37" src="../../web/dist/icon-192.png">觀象</a><nav aria-label="查看相關作品"><a href="../../web/dist/field.html">回校讀室</a><a href="../../START.html">試用指南</a></nav></header>
+<main><div class="intro"><p class="eyebrow">口述校讀室　 /　追問測試　·　GX-Ask-1.0</p>
+<h1>這 72 句，觀象會怎樣追問？</h1>
+<p class="lead">開啟後會在這部裝置核對全部 72 句。先看模型會問甚麼，再跟編題者的預設比較。也可挑出問錯或停筆的句子，看看哪一步改變了結果。</p>
+<p class="muted">項目方另寫的虛構短句，每類 12 句。只測第一道追問的類型。沒有真人訪談、同業獨立評分或命理真偽判斷。</p>
+<div class="stats" id="stats" aria-label="四種處理的吻合數"></div>
+<div class="actions"><button type="button" class="primary" id="again">重新核對全部</button><button type="button" id="trouble">看錯例 R09</button><output role="status" id="result" aria-live="polite">正在核對。若未能完成，請使用支援 JavaScript 的瀏覽器開啟原檔。</output></div>
+<p class="muted" id="method"></p></div>
+<div id="parts" hidden>
+<section aria-labelledby="list-start" class="group">
+<div class="line"><h2 id="list-start" tabindex="-1">找出哪句問偏了</h2><span class="mark" id="count" role="status"></span></div>
+<p class="muted">按下句子看原話、各步判斷和最後建議。「分差或線索不足」可同時屬於其他類別。篩選只改變下方清單。</p>
+<div class="tools"><div class="filter" id="filters" role="group" aria-label="篩選測試片段"></div>
+<label>找片段<input type="search" id="match" spellcheck="false" placeholder="題號、題型、字詞" maxlength="50" autocomplete="off"></label>
+<button id="clear" type="button" hidden>清除篩選</button></div>
+<div class="ledger"><div class="list book" id="cases" role="group" aria-label="測試片段"></div>
+<div id="reading"><div class="read book"><article aria-label="當前測試說明" id="view" class="detail-anchor"></article>
+<div class="pager"><span id="read-title" role="status"></span><button type="button" id="prev">上一句</button><button type="button" id="next">下一句</button></div></div></div></div></section>
+<section aria-labelledby="gate-title" class="group"><h2 id="gate-title">同一段話，改了用途還能交付嗎？</h2>
+<p id="why-gate"></p><div class="gates" id="options"></div><output id="out" role="status" aria-live="polite"></output>
+<p class="muted">只模擬一個已核定版本，期限為 90 天。若同時有多個條件不符，顯示第一個阻擋原因。這個操作不能證明身份或真實授權，也不會傳出文件。</p></section>
+</div>
+<section class="group" aria-labelledby="how"><h2 id="how">數字從哪裏來？</h2>
+<details><summary>訓練、測試和覆核方法</summary><p>本頁封裝了公開版的 GX-Ask-1.0 模型、追問邏輯、輸入檢查和交付規則，另用原有關鍵詞表作比較。在瀏覽器逐句計算後，才按編題者標上去的類別計分，並核對保存的結果。關閉頁面不保存搜尋。</p>
+<p>模型用 240 條另外編寫的文字訓練。2,703 項特徵由單字和相鄰兩字組成。六類最高兩個分數相差少於 0.16、命中特徵少於三項或正規化後少於四字時，會改問開放題。這個選擇能否改善訪談，還要讓人實際試用。</p>
+<p>短句和訓練資料來自同一項目。沒有完全重複的文字，不代表沒有編寫風格偏差。題型也可能有超過一個合理答案。60 種用途檢查和 72 句是兩件不同的事，不可合併分母。</p>
+<p>題庫與初版模型凍結後，團隊另以口語短句修正停止條件，也覆核過這批題目的變化。這是公開開發紀錄，不是第三方盲測。</p>
+<p>編號前綴 T、S、R、C、G、O 分別代表詞義、師承、更正、條件、手勢和開放提問。這裏不會核對虛構講者答覆是否正確，也不會代替他們作答。</p>
+</details><details><summary>下載與獨立檢查</summary>
+<p>以下資料附於完整下載檔。純文字檔可用文字編輯器打開。公開測試會顯示為英文欄位，表內 policy 只含開放提問的門檻。要看包含停筆的分數，請閱 product 的 fullPath 欄。</p>
+<p><a href="holdout.tsv">72 句原題</a>　<a href="results/routes.tsv">各階段輸出</a>　<a href="results/product.json">完整流程與用途</a>　<a href="evaluation.md">測試設計</a>　<a href="check.cjs">核對腳本</a></p>
+<p class="muted">檔案以固定版本組成。離線裝置可核對本頁的計算結果，獨立驗證程式與檔案完整性仍要比對公開程式碼。</p></details></section>
+<footer><span>觀象口述校讀室　·　虛構練習</span><a href="README.md">程式與資源說明</a></footer></main>
+<script src="../../web/dist/fieldnotes/router-model.js"></script>
+<script src="../../web/dist/fieldnotes/router.js"></script>
+<script src="../../web/dist/fieldnotes/example-pairs.js"></script>
+<script src="../../web/dist/fieldnotes/samples.js"></script>
+<script src="../../web/dist/fieldnotes/agent.js"></script>
+<script src="review-data.js"></script>
+<script src="review.js"></script>
+</body></html>

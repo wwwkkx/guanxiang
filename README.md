@@ -13,6 +13,10 @@
 
 </div>
 
+> **口述校讀室 · Field notes preview**　[下載開發分支 ZIP](https://github.com/wwwkkx/guanxiang/archive/refs/heads/feature/fieldnotes-agent.zip) 後完整解壓，開啟最外層的 `START.html`。可試粵語教學追問、核稿及用途限制。只用虛構片段。 [方法與測試](tools/fieldnotes/README.md)
+>
+> Unzip the development branch and open `START.html` for two offline exercises. No account, API key, or personal examples needed.
+
 ---
 
 ## 中文
