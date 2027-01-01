@@ -13,3 +13,18 @@ This product bundles third-party software:
 The original editorial copy (interpretation texts) used on lookelephant.site is
 NOT included. server/content/editorial-copy.json in this repository is a
 structural placeholder and contains no original interpretation text.
+Field notes extension (2027)
+
+- Original Guanxiang site assets and a public, computed classroom fixture.
+  The fixture was derived with lunar-javascript and GX-pattern-3.0 by
+  tools/fieldnotes/build-pairs.cjs. No personal consultation records.
+- Limited character forms for the interface and trainer use
+  opencc-python-reimplemented 0.1.7 (Apache-2.0).
+  OpenCC-Python
+  Copyright 2016
+  This product includes dictionary data and configurations developed by
+  OpenCC (https://github.com/BYVoid/OpenCC).
+  https://github.com/yichen0831/opencc-python
+- Fictitious exercises, code and tests developed with OpenAI ChatGPT / Codex
+  assistance. The demonstration illustration was generated with OpenAI.
+  The optional offline model comparison does not distribute Qwen weights.

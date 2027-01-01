@@ -1,0 +1,6 @@
+# Keep fixtures and the portable model byte-reproducible on Windows checkouts.
+tools/fieldnotes/** text eol=lf
+web/dist/fieldnotes/*.js text eol=lf
+web/dist/fieldnotes/*.css text eol=lf
+web/dist/fieldnotes/*.jpg binary
+web/dist/field.html text eol=lf

@@ -30,6 +30,7 @@
 
 | 模块 | 说明 |
 |---|---|
+| [口述校读室](tools/fieldnotes/README.md) | 在开发站打开 `/field.html`，用虚构片段练习田野追问、保留异说和限定备课用途。可打包为单文件，浏览器本地运行。 |
 | 排盘输入 | 公历日期时间整段粘贴、城市搜索（Open-Meteo，港澳台层级处理）、手动经纬度 + IANA 时区、寒暖记忆修正、历史夏令时处理 |
 | 时空校正 | 经度校正 + 均时差 → 真太阳时；晚子时换日口径可选 |
 | 格局判定 | `GX-pattern-3.0`：月令本气定本格，余气透干另列“变化”，配合成立 / 受阻逐项审查 |
@@ -129,6 +130,7 @@ It deliberately **does not score lives, issue fatalistic predictions, or present
 
 | Area | Details |
 |---|---|
+| [Oral teaching field notes](tools/fieldnotes/README.md) | Visit `/field.html` in this build. Practice interviewing with fictional dialogue, contrast two examples and review permission to prepare a lesson. Runs locally in the browser. |
 | Birth input | Paste-friendly date/time, city search (Open-Meteo, with region-aware handling for Hong Kong, Macau and Taiwan), manual lat/lon + IANA time zone, optional climate memory, historical DST handling |
 | Time correction | Longitude correction + equation of time → apparent solar time; configurable late-Zi day boundary |
 | Chart structure | `GX-pattern-3.0`: the month's main qi defines the structure, transparent residual qi is shown separately, and supporting/blocking conditions are audited one by one |

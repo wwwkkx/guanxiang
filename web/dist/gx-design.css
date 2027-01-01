@@ -916,3 +916,30 @@ body.gx-quickbar-on .result .tab-panel { scroll-margin-top: 72px; }
 :root[data-theme] #gx-share-close:hover { border-color: var(--ds-accent-line); }
 :root[data-theme] .gx-share-privacy, :root[data-theme] .gx-share-warning { background: var(--ds-surface-2); border: 1px solid var(--ds-border); border-radius: var(--ds-r-md); color: var(--ds-text-2); }
 :root[data-theme] .gx-share-footer, :root[data-theme] .gx-share-header { border-color: var(--ds-border); }
+
+/* Local fieldwork practice entry. Keep the public navigation usable at 320px. */
+:root[data-theme] .gx-learn-page .gx-field-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--ds-control-h);
+  font-weight: 600;
+  color: var(--ds-link);
+  text-underline-offset: 4px;
+}
+:root[data-theme] body .gx-site-nav:has(a[href="/field.html"]) {
+  flex-wrap: wrap;
+}
+:root[data-theme] body .gx-site-nav a[href="/field.html"] {
+  min-height: 36px;
+  white-space: nowrap;
+}
+
+@media (max-width: 361px) {
+  :root[data-theme] body > header:has(.gx-site-nav a[href="/field.html"]) {
+    column-gap: 6px;
+    row-gap: 6px;
+  }
+  :root[data-theme] body > header:has(a[href="/field.html"]) .brand { gap: 6px; }
+  :root[data-theme] body > header:has(a[href="/field.html"]) #gx-theme-control button { min-width: 26px; padding-inline: 5px; }
+  :root[data-theme] body > header:has(a[href="/field.html"]) a.account-entry { margin-inline-start: 0; padding-inline: 9px; }
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-HK" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>口述校讀室 · 觀象 Guanxiang</title>
+  <meta name="description" content="用虛構的粵語師徒對話，練習追問、校對原意和核准備課用途。文字在瀏覽器內分析。">
+  <meta property="og:title" content="觀象口述校讀室">
+  <meta property="og:description" content="試問一句，看看口傳命理的教法還少了哪些條件。">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="stylesheet" href="fieldnotes/desk.css">
+  <link rel="stylesheet" href="gx-design.css">
+  <script defer src="fieldnotes/router-model.js"></script>
+  <script defer src="fieldnotes/router.js"></script>
+  <script defer src="fieldnotes/example-pairs.js"></script>
+  <script defer src="fieldnotes/samples.js"></script>
+  <script defer src="fieldnotes/agent.js"></script>
+  <script defer src="fieldnotes/copy.js"></script>
+  <script defer src="fieldnotes/sheet.js"></script>
+  <script defer src="fieldnotes/desk.js"></script>
+</head>
+<body class="gx-field">
+  <a class="gx-skip" href="#work">直接試用</a>
+  <div class="mast">
+    <header class="wrap">
+      <a class="wordmark" href="/" aria-label="回到觀象主站" id="site-brand" rel="noreferrer">
+        <img width="42" height="42" src="icon-192.png" alt=""><strong>觀象</strong>
+      </a>
+      <span class="deskname">口述校讀室</span>
+      <nav aria-label="工具">
+        <button class="text" data-do="field">訪談提綱</button>
+        <button class="text" data-do="method">方法與測試</button>
+        <span class="switch-bar" aria-hidden="true"></span>
+        <button data-do="lang" data-verbatim class="icon-text" aria-label="简体，切換至簡體中文">简体</button>
+        <button data-do="theme" class="icon-text" aria-label="切換夜間模式"></button>
+      </nav>
+    </header>
+  </div>
+  <main class="wrap" id="work" tabindex="-1">
+    <div class="opening">
+      <div>
+        <p class="eyeline">田野訪談工具 <span lang="en">FIELD NOTES</span></p>
+        <h1>聽師傅怎樣教</h1>
+        <p class="lede">讓智能體找出值得追問的一句，請講者核對後再寫成備課頁。</p>
+      </div>
+      <button class="outline launch" data-do="new">自擬片段</button>
+    </div>
+    <nav class="cases" id="cases" aria-label="切換虛構對話"></nav>
+    <div id="panel" tabindex="-1" aria-label="校讀工作區">
+      <p class="fallback">正在開啟本機校讀工具。如這句話一直沒有消失，請換用已啟用 JavaScript 的瀏覽器，或播放配套示範影片。</p>
+    </div>
+    <div class="under">
+      <p class="privacy"><span aria-hidden="true" id="lock-icon"></span>只用虛構片段。校讀在本機進行，重新載入即清空。</p>
+      <button class="text" id="audit" data-do="trace">查看處理記錄</button>
+    </div>
+    <div class="narrow-tools" aria-label="更多工具">
+      <button class="text" data-do="field">訪談提綱</button>
+      <button class="text" data-do="method">方法與測試</button>
+    </div>
+  </main>
+  <div class="foot wrap">
+    <footer><span>觀象 <span lang="en">Guanxiang</span></span>
+      <p>只記錄講者怎樣說，不判定命理真偽或個人命運。</p>
+      <nav aria-label="相關資料">
+        <a href="learn.html" rel="noreferrer" id="site-learn">觀象小課堂</a>
+        <button class="text" data-do="source">資料與授權</button>
+      </nav>
+    </footer>
+  </div>
+  <dialog aria-labelledby="drawer-name" id="drawer">
+    <div class="dialoghead"><h2 id="drawer-name"></h2>
+      <button class="icon-text" data-do="close" aria-label="關閉視窗"></button>
+    </div>
+    <div id="drawer-body"></div>
+  </dialog>
+  <span class="sr-only" id="announce" aria-live="polite"></span>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>

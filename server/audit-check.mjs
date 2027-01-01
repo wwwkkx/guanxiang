@@ -7,6 +7,6 @@ const env={...process.env,ENV_FILE:join(dir,'unused.env'),DATABASE_PATH:join(dir
 delete env.PID_FILE;
 const run=args=>{const result=spawnSync(process.execPath,args,{env,stdio:'inherit',timeout:120000});if(result.error)throw result.error;if(result.status!==0)process.exit(result.status||1);};
 for(const file of readdirSync('src').filter(f=>f.endsWith('.mjs')))run(['--check','src/'+file]);
-const suites=['review-check.mjs','pattern-check.mjs','workbench-check.mjs','frontend-state-check.mjs','accounts-check.mjs','profiles-check.mjs','journal-check.mjs','integration-check.mjs','backend-security-check.mjs','ai-contract-check.mjs'];
+const suites=['review-check.mjs','pattern-check.mjs','workbench-check.mjs','frontend-state-check.mjs','../tools/fieldnotes/check.cjs','../tools/fieldnotes/build-pairs.cjs','../tools/fieldnotes/evaluate.cjs','accounts-check.mjs','profiles-check.mjs','journal-check.mjs','integration-check.mjs','backend-security-check.mjs','ai-contract-check.mjs'];
 for(const suite of suites){if(!existsSync(suite))throw Error('Missing suite: '+suite);console.log('\nRunning '+suite);run([suite]);}
 console.log('\nPASS: '+suites.length+' audit suites; no live database, email delivery, or paid AI calls.');

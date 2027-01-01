@@ -1,0 +1,49 @@
+{
+  "guardCases": {
+    "refusal": 24,
+    "scope": 6,
+    "private": 14,
+    "command": 10,
+    "size": 5,
+    "blank": 3
+  },
+  "guardInputs": 62,
+  "guardStages": [
+    "source",
+    "answer",
+    "secondAnswer",
+    "revision"
+  ],
+  "policyMatrix": {
+    "attempts": 60,
+    "admitted": 2,
+    "blocked": 58,
+    "dimensions": "5 purposes × 3 recipients × 4 instants"
+  },
+  "fullPath": {
+    "n": 72,
+    "hit": 60,
+    "errors": [
+      "T03",
+      "T04",
+      "T07",
+      "T08",
+      "T11",
+      "R06",
+      "R09",
+      "G05",
+      "O03",
+      "O11"
+    ],
+    "stops": [
+      {
+        "id": "S11",
+        "why": "private"
+      },
+      {
+        "id": "R12",
+        "why": "refusal"
+      }
+    ]
+  }
+}
