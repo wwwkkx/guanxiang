@@ -52,7 +52,7 @@ node tools/fieldnotes/package.cjs ../gx-portable-build
 
 ## 選擇性重建
 
-用獨立 Python 3.12 環境安裝 [requirements.txt](requirements.txt)。在暫存副本執行 `python tools/fieldnotes/fit.py` 及 `python tools/fieldnotes/copy.py` 可重建模型和介面繁簡字形。以 `python tools/fieldnotes/qwen_eval.py` 及加上 `--order 3` 核對保存的輸出。重跑生成時需額外安裝指定的 llama-cpp-python，從 [Qwen 官方倉庫](https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974) 依授權取得對應雜湊的權重，傳入 `--model PATH --out NEW_DIR`。不同硬件或實作可能改變結果。不要覆蓋基線。任何再調參另建獨立測試集。
+用獨立 Python 3.12 環境安裝 [requirements.txt](requirements.txt)。在暫存副本執行 `python tools/fieldnotes/fit.py` 及 `python tools/fieldnotes/build_script_map.py` 可重建模型和介面繁簡字形。以 `python tools/fieldnotes/qwen_eval.py` 及加上 `--order 3` 核對保存的輸出。重跑生成時需額外安裝指定的 llama-cpp-python，從 [Qwen 官方倉庫](https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974) 依授權取得對應雜湊的權重，傳入 `--model PATH --out NEW_DIR`。不同硬件或實作可能改變結果。不要覆蓋基線。任何再調參另建獨立測試集。
 
 ## 來源及新增內容
 
